@@ -1,0 +1,1988 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="MyFit Closet" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAEkklEQVR42u2dTWobQRBGx8Xshb0RBET2Xvh+OUHu5xsEQ8AbG98gC4MJmtF4fvqn6qv3VkaaxDPdz/VVS6PW3en8OADMYQwBIAcgByAHIAcgByAHIAcgByAHIAcAcgBywHHG7mdwerhnGm7x8faeTg6E2DFQ7UUZcSKcKM0sGbs70bdyBqoc7S25q30n2OzlIUSIkawox/RicCLWwNaS4+oC0CLiCJeXAy1kFDHMCM3VCJddD5asHH0X5ZSQ4oNvmKFXQkrVD8MM/KgoB2ao+mGYgR/Vew7McLuE6SNH+7eCYKsfR4qHHTcDAq1yW8cKZUM1XOygjJghHC52xAzQDhcrIiZIhgt3n8NNNr/xJtltvL48Tx88X570MmXTrI2Z/zJmnZg+q2QJsVLAjH1Hpo4VjUzZPdmhS8iOuTMKRpt/S6wom5HQD5ayUKLniN5wLP/RX/UTmw5WbTuyVI6FyT5fnqaTPftgtnDJHivLNSDtKxzIsWruM/uRQo4aKZAhWfJWjvUlgZfPAZADVpPiXdnkiw4qByAHECtugynVHUDIQftCrAByAHIAcgByAHIAS9mAyH/ijcoByAHIAcgByAHIAcgByAHIkZnXl+dbn0BJu2cLcqya/uR+sO3TgB/IsX/K0/qRcdunHZOd0w+2faprFXKImLG8YUvCEpJlC4Y1Zlz9gB+WwYytBWONH+zPkcIMIiadHJuiZPcB2n5YzoIxrL5FNHPEWEIz1kTGVo0k/bCEZuz4b3O2IKakRSUz0rYglqdgFPkcSqoWxJKYUfDX5YkYi65FYzNSRYxpF4yqH2mUjxgTNqPBaWhHjEXUwokZ8hFjYgVj6PTpeMmIMSUzajcZx6WM5YcpmdH9JMVaEAuhRQgz9FoQEygYDrfg0WhBLLoZbk9eIGLMrRahzdCIGAtaMALt5hY3YiyiGUM0gkaMudJC0oy4EWNRCsYgsTForIixEGbEajKOK+7EDwthxqBFlBbE+mqR0IxALYh5Lhjyu487b0HMrRlDDjxHzOhNiyHl1xWcL0/LI9PlWylHV1r4XO674nNw2ijCPqTQWw6KQcTxpHIAcoBbOfi+tIjjSeUAB0vZT9npTAPV4FH42oBYAeQA5ADkAOQA5ADkAOQAQA5ADkAOQA5ADkAOcMzo51T+/v4zffDHr58cn71yzI4UjyPHNyMyfTbb8fQcQEMKyAG55Ph4e//84fRwX/Ykllv06bPZji/C16x9zWOYynFrRHi8I3en82NV+8AJgSsHhG9I67Ud4K1sUDkAOaCNHCRLkkyhckA1OSgegcpGIzl4kSMiO2bNDv4miodkt1Gs58APvUA5KgfhIhwoBSoH4aIaKIWXsvihFChl5PhfTPzwZsbB6C9QOfBD0oxisYIfemaU7DnwQ8yMYeudYFtbIZa77dvPgmNe+I23qzOjhMQ1o3zloIRoaFFXjtmygSKxBraiHAvJgiUhRrK6HN92HojiduhayEF/WrXrr8fY5aqwxLMTfeSYvU5EcZu5Y/LrhwW4+xyQA5ADkAOQA5ADkAOQA5ADkAOQAwA5YD3/ABFQwp/uhobXAAAAAElFTkSuQmCC" />
+  <link rel="icon" type="image/png" sizes="180x180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAEkklEQVR42u2dTWobQRBGx8Xshb0RBET2Xvh+OUHu5xsEQ8AbG98gC4MJmtF4fvqn6qv3VkaaxDPdz/VVS6PW3en8OADMYQwBIAcgByAHIAcgByAHIAcgByAHIAcAcgBywHHG7mdwerhnGm7x8faeTg6E2DFQ7UUZcSKcKM0sGbs70bdyBqoc7S25q30n2OzlIUSIkawox/RicCLWwNaS4+oC0CLiCJeXAy1kFDHMCM3VCJddD5asHH0X5ZSQ4oNvmKFXQkrVD8MM/KgoB2ao+mGYgR/Vew7McLuE6SNH+7eCYKsfR4qHHTcDAq1yW8cKZUM1XOygjJghHC52xAzQDhcrIiZIhgt3n8NNNr/xJtltvL48Tx88X570MmXTrI2Z/zJmnZg+q2QJsVLAjH1Hpo4VjUzZPdmhS8iOuTMKRpt/S6wom5HQD5ayUKLniN5wLP/RX/UTmw5WbTuyVI6FyT5fnqaTPftgtnDJHivLNSDtKxzIsWruM/uRQo4aKZAhWfJWjvUlgZfPAZADVpPiXdnkiw4qByAHECtugynVHUDIQftCrAByAHIAcgByAHIAS9mAyH/ijcoByAHIAcgByAHIAcgByAHIkZnXl+dbn0BJu2cLcqya/uR+sO3TgB/IsX/K0/qRcdunHZOd0w+2faprFXKImLG8YUvCEpJlC4Y1Zlz9gB+WwYytBWONH+zPkcIMIiadHJuiZPcB2n5YzoIxrL5FNHPEWEIz1kTGVo0k/bCEZuz4b3O2IKakRSUz0rYglqdgFPkcSqoWxJKYUfDX5YkYi65FYzNSRYxpF4yqH2mUjxgTNqPBaWhHjEXUwokZ8hFjYgVj6PTpeMmIMSUzajcZx6WM5YcpmdH9JMVaEAuhRQgz9FoQEygYDrfg0WhBLLoZbk9eIGLMrRahzdCIGAtaMALt5hY3YiyiGUM0gkaMudJC0oy4EWNRCsYgsTForIixEGbEajKOK+7EDwthxqBFlBbE+mqR0IxALYh5Lhjyu487b0HMrRlDDjxHzOhNiyHl1xWcL0/LI9PlWylHV1r4XO674nNw2ijCPqTQWw6KQcTxpHIAcoBbOfi+tIjjSeUAB0vZT9npTAPV4FH42oBYAeQA5ADkAOQA5ADkAOQAQA5ADkAOQA5ADkAOcMzo51T+/v4zffDHr58cn71yzI4UjyPHNyMyfTbb8fQcQEMKyAG55Ph4e//84fRwX/Ykllv06bPZji/C16x9zWOYynFrRHi8I3en82NV+8AJgSsHhG9I67Ud4K1sUDkAOaCNHCRLkkyhckA1OSgegcpGIzl4kSMiO2bNDv4miodkt1Gs58APvUA5KgfhIhwoBSoH4aIaKIWXsvihFChl5PhfTPzwZsbB6C9QOfBD0oxisYIfemaU7DnwQ8yMYeudYFtbIZa77dvPgmNe+I23qzOjhMQ1o3zloIRoaFFXjtmygSKxBraiHAvJgiUhRrK6HN92HojiduhayEF/WrXrr8fY5aqwxLMTfeSYvU5EcZu5Y/LrhwW4+xyQA5ADkAOQA5ADkAOQA5ADkAOQAwA5YD3/ABFQwp/uhobXAAAAAElFTkSuQmCC" />
+  <link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogIk15Rml0IENsb3NldCIsICJzaG9ydF9uYW1lIjogIk15Rml0IiwgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsICJiYWNrZ3JvdW5kX2NvbG9yIjogIiNmOGY4ZjYiLCAidGhlbWVfY29sb3IiOiAiI2ZmZmZmZiIsICJpY29ucyI6IFt7InNyYyI6ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQUxRQUFBQzBDQUlBQUFDeXI1RmxBQUFFa2tsRVFWUjQydTJkVFdvYlFSQkd4OFhzaGIwUkJFVDJYdmgrT1VIdTV4c0VROEFiRzk4Z0M0TUptdEY0ZnZxbjZxdjNWa2FheERQZHovVlZTNlBXM2VuOE9BRE1ZUXdCSUFjZ0J5QUhJQWNnQnlBSElBY2dCeUFISUFjQWNnQnl3SEhHN21kd2VyaG5HbTd4OGZhZVRnNkUyREZRN1VVWmNTS2NLTTBzR2JzNzBiZHlCcW9jN1MyNXEzMG4yT3psSVVTSWthd294L1JpY0NMV3dOYVM0K29DMENMaUNKZVhBeTFrRkRITUNNM1ZDSmRkRDVhc0hIMFg1WlNRNG9Odm1LRlhRa3JWRDhNTS9LZ29CMmFvK21HWWdSL1ZldzdNY0x1RTZTTkgrN2VDWUtzZlI0cUhIVGNEQXExeVc4Y0taVU0xWE95Z2pKZ2hIQzUyeEF6UURoY3JJaVpJaGd0M244Tk5Oci94SnRsdHZMNDhUeDg4WDU3ME1tWFRySTJaL3pKbW5aZytxMlFKc1ZMQWpIMUhwbzRWalV6WlBkbWhTOGlPdVRNS1JwdC9TNndvbTVIUUQ1YXlVS0xuaU41d0xQL1JYL1VUbXc1V2JUdXlWSTZGeVQ1Zm5xYVRQZnRndG5ESkhpdkxOU0R0S3h6SXNXcnVNL3VSUW80YUtaQWhXZkpXanZVbGdaZlBBWkFEVnBQaVhkbmtpdzRxQnlBSEVDdHVneW5WSFVESVFmdENyQUJ5QUhJQWNnQnlBSElBUzltQXlIL2lqY29CeUFISUFjZ0J5QUhJQWNnQnlBSElrWm5YbCtkYm4wQkp1MmNMY3F5YS91UitzTzNUZ0IvSXNYL0swL3FSY2R1bkhaT2QwdysyZmFwckZYS0ltTEc4WVV2Q0VwSmxDNFkxWmx6OWdCK1d3WXl0QldPTkgrelBrY0lNSWlhZEhKdWlaUGNCMm41WXpvSXhyTDVGTkhQRVdFSXoxa1RHVm8way9iQ0VadXo0YjNPMklLYWtSU1V6MHJZZ2xxZGdGUGtjU3FvV3hKS1lVZkRYNVlrWWk2NUZZek5TUll4cEY0eXFIMm1VanhnVE5xUEJhV2hIakVYVXdva1o4aEZqWWdWajZQVHBlTW1JTVNVemFqY1p4NldNNVljcG1kSDlKTVZhRUF1aFJRZ3o5Rm9RRXlnWURyZmcwV2hCTExvWmJrOWVJR0xNclJhaHpkQ0lHQXRhTUFMdDVoWTNZaXlpR1VNMGdrYU11ZEpDMG95NEVXTlJDc1lnc1RGb3JJaXhFR2JFYWpLT0srN0VEd3RoeHFCRmxCYkUrbXFSMEl4QUxZaDVMaGp5dTQ4N2IwSE1yUmxERGp4SHpPaE5peUhsMXhXY0wwL0xJOVBsV3lsSFYxcjRYTzY3NG5OdzJpakNQcVRRV3c2S1FjVHhwSElBY29CYk9maSt0SWpqU2VVQUIwdlpUOW5wVEFQVjRGSDQyb0JZQWVRQTVBRGtBT1FBNUFEa0FPUUFRQTVBRGtBT1FBNUFEa0FPY016bzUxVCsvdjR6ZmZESHI1OGNuNzF5ekk0VWp5UEhOeU15ZlRiYjhmUWNRRU1LeUFHNTVQaDRlLy84NGZSd1gvWWtsbHYwNmJQWmppL0MxNng5eldPWXluRnJSSGk4STNlbjgyTlYrOEFKZ1NzSGhHOUk2N1VkNEsxc1VEa0FPYUNOSENSTGtreWhja0ExT1NnZWdjcEdJemw0a1NNaU8yYk5EdjRtaW9ka3QxR3M1OEFQdlVBNUtnZmhJaHdvQlNvSDRhSWFLSVdYc3ZpaEZDaGw1UGhmVFB6d1pzYkI2QzlRT2ZCRDBveGlzWUlmZW1hVTdEbndROHlNWWV1ZFlGdGJJWmE3N2R2UGdtTmUrSTIzcXpPamhNUTFvM3psb0lSb2FGRlhqdG15Z1NLeEJyYWlIQXZKZ2lVaFJySzZITjkySG9qaWR1aGF5RUYvV3JYcnI4Zlk1YXF3eExNVGZlU1l2VTVFY1p1NVkvTHJod1c0K3h5UUE1QURrQU9RQTVBRGtBT1FBNUFEa0FPUUF3QTVZRDMvQUJGUXdwL3Vob2JYQUFBQUFFbEZUa1N1UW1DQyIsICJzaXplcyI6ICIxODB4MTgwIiwgInR5cGUiOiAiaW1hZ2UvcG5nIn1dfQ==" />
+  <title>MyFit Closet — 神サイズ判定 & ワードローブ管理</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #f8f8f6;
+      color: #0f172a;
+      -webkit-tap-highlight-color: transparent;
+    }
+    header {
+      padding-top: env(safe-area-inset-top, 0px);
+    }
+    main {
+      padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px));
+    }
+    .tab-btn.active {
+      background-color: #0f172a;
+      color: #ffffff;
+    }
+    .tab-btn:not(.active) {
+      color: #475569;
+    }
+    .tab-btn:not(.active):hover {
+      background-color: #f1f5f9;
+      color: #0f172a;
+    }
+    .card-shadow {
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.03);
+    }
+    input[type="range"] {
+      accent-color: #0f172a;
+    }
+    .toast-enter {
+      animation: toastSlide 0.25s ease-out forwards;
+    }
+    @keyframes toastSlide {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-slate-900 selection:text-white">
+  <!-- Header -->
+  <header class="sticky top-0 z-30 bg-white/90 backdrop-blur border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-9 h-9 rounded-xl bg-slate-900 text-white flex items-center justify-center shrink-0">
+          <i data-lucide="scissors" class="w-4 h-4"></i>
+        </div>
+        <div class="min-w-0">
+          <h1 class="text-base sm:text-lg font-bold tracking-tight text-slate-900 truncate">MyFit Closet</h1>
+          <p class="text-[11px] text-slate-500 hidden sm:block">神サイズ判定（丈詰め対応） &amp; ワードローブ管理</p>
+        </div>
+      </div>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-1 bg-slate-100 p-1 rounded-xl" aria-label="メインメニュー">
+        <button type="button" data-tab="checker" class="tab-btn active px-3.5 py-1.5 rounded-lg text-sm font-medium transition flex items-center gap-1.5">
+          <i data-lucide="ruler" class="w-4 h-4"></i>
+          <span>神サイズ判定</span>
+        </button>
+        <button type="button" data-tab="wardrobe" class="tab-btn px-3.5 py-1.5 rounded-lg text-sm font-medium transition flex items-center gap-1.5">
+          <i data-lucide="shirt" class="w-4 h-4"></i>
+          <span>ワードローブ</span>
+          <span id="nav-wardrobe-count" class="text-[11px] px-1.5 py-0.5 rounded-full bg-slate-200 text-slate-700 font-semibold">0</span>
+        </button>
+        <button type="button" data-tab="declutter" class="tab-btn px-3.5 py-1.5 rounded-lg text-sm font-medium transition flex items-center gap-1.5">
+          <i data-lucide="sparkles" class="w-4 h-4"></i>
+          <span>断捨離・分析</span>
+        </button>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button type="button" id="btn-open-add-modal" class="px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs sm:text-sm font-medium transition flex items-center gap-1.5 shrink-0">
+          <i data-lucide="plus" class="w-4 h-4"></i>
+          <span>服を登録</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <div class="md:hidden border-t border-slate-100 px-3 py-2 bg-white">
+      <div class="grid grid-cols-3 gap-1 bg-slate-100 p-1 rounded-xl">
+        <button type="button" data-tab="checker" class="tab-btn active py-1.5 rounded-lg text-xs font-medium transition flex items-center justify-center gap-1">
+          <i data-lucide="ruler" class="w-3.5 h-3.5"></i>
+          <span>サイズ判定</span>
+        </button>
+        <button type="button" data-tab="wardrobe" class="tab-btn py-1.5 rounded-lg text-xs font-medium transition flex items-center justify-center gap-1">
+          <i data-lucide="shirt" class="w-3.5 h-3.5"></i>
+          <span>手持ち服</span>
+        </button>
+        <button type="button" data-tab="declutter" class="tab-btn py-1.5 rounded-lg text-xs font-medium transition flex items-center justify-center gap-1">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+          <span>断捨離分析</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 pb-20">
+    <!-- ==================== TAB 1: 神サイズ判定 ==================== -->
+    <section id="view-checker" class="space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <!-- Left Column: Reference Garment + Alteration Rules + Input -->
+        <div class="lg:col-span-5 space-y-5">
+          <!-- Step 1: 基準服選択 -->
+          <div class="bg-white rounded-2xl border border-slate-200/80 p-5 card-shadow space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span class="w-6 h-6 rounded-full bg-slate-900 text-white text-xs font-bold flex items-center justify-center">1</span>
+                <h2 class="text-sm font-bold text-slate-900">比較する「神サイズ基準服」を選ぶ</h2>
+              </div>
+              <span class="text-[11px] font-medium px-2 py-0.5 rounded-full bg-amber-50 text-amber-700 border border-amber-200">基準データ</span>
+            </div>
+
+            <div>
+              <label for="ref-select" class="sr-only">基準服を選択</label>
+              <select id="ref-select" class="w-full rounded-xl border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-sm font-medium text-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-900 focus:bg-white transition"></select>
+            </div>
+
+            <div id="ref-summary-box" class="rounded-xl bg-slate-50 border border-slate-200/70 p-3.5 space-y-2.5">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+
+          <!-- Step 2: お直し（丈詰め）& 許容ルール -->
+          <div class="bg-white rounded-2xl border border-slate-200/80 p-5 card-shadow space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span class="w-6 h-6 rounded-full bg-slate-900 text-white text-xs font-bold flex items-center justify-center">2</span>
+                <h2 class="text-sm font-bold text-slate-900">お直し（丈詰め）前提 &amp; 判定ルール</h2>
+              </div>
+              <button type="button" id="btn-toggle-tolerances" class="text-xs font-medium text-slate-600 hover:text-slate-900 underline underline-offset-2">詳細設定</button>
+            </div>
+
+            <!-- Alteration Toggle Card -->
+            <div class="rounded-xl bg-indigo-50/70 border border-indigo-200/80 p-3.5 space-y-3">
+              <label class="flex items-start justify-between gap-3 cursor-pointer">
+                <div>
+                  <div class="text-sm font-bold text-indigo-950 flex items-center gap-1.5">
+                    <i data-lucide="scissors" class="w-4 h-4 text-indigo-600"></i>
+                    <span>お直し（丈詰め）前提で判定する</span>
+                  </div>
+                  <p class="text-xs text-indigo-900/75 mt-0.5">肩幅に合わせると着丈が長くなる場合でも、丈詰めで神サイズにできる候補を「おすすめ」判定します。</p>
+                </div>
+                <input type="checkbox" id="toggle-hemming" checked class="mt-1 w-5 h-5 rounded border-indigo-300 text-indigo-600 focus:ring-indigo-600 shrink-0" />
+              </label>
+
+              <div id="hemming-controls" class="pt-2 border-t border-indigo-200/70 space-y-3">
+                <div>
+                  <div class="flex items-center justify-between text-xs font-medium text-indigo-950 mb-1">
+                    <span id="hemming-label">許容する最大丈詰め幅（着丈）</span>
+                    <span id="hemming-max-val" class="font-bold text-indigo-700 bg-white px-2 py-0.5 rounded-md border border-indigo-200">最大 -6.0 cm</span>
+                  </div>
+                  <input type="range" id="hemming-max-range" min="1" max="10" step="0.5" value="6" class="w-full cursor-pointer" />
+                  <div class="flex justify-between text-[10px] text-indigo-700/70 mt-0.5">
+                    <span>-1cm</span>
+                    <span>-5cm</span>
+                    <span>-10cm</span>
+                  </div>
+                </div>
+
+                <label id="sleeve-hem-wrap" class="flex items-center gap-2 text-xs font-medium text-indigo-950 cursor-pointer">
+                  <input type="checkbox" id="toggle-sleeve-hem" class="w-4 h-4 rounded border-indigo-300 text-indigo-600 focus:ring-indigo-600" />
+                  <span>袖丈も最大 -4.0cm までお直し前提に含める</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Collapsible Fine Tolerance Settings -->
+            <div id="tolerance-panel" class="hidden pt-2 border-t border-slate-100 space-y-3">
+              <p class="text-xs text-slate-500">基準服との差（cm）で「◎ジャスト」と判定する許容範囲を調整できます。</p>
+              <div id="tolerance-inputs" class="grid grid-cols-2 gap-3 text-xs">
+                <!-- Populated dynamically -->
+              </div>
+              <div class="flex justify-end">
+                <button type="button" id="btn-reset-tolerances" class="text-xs text-slate-500 hover:text-slate-800 underline">デフォルトに戻す</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 3: ネット商品サイズ入力 -->
+          <div class="bg-white rounded-2xl border border-slate-200/80 p-5 card-shadow space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <span class="w-6 h-6 rounded-full bg-slate-900 text-white text-xs font-bold flex items-center justify-center">3</span>
+                <h2 class="text-sm font-bold text-slate-900">ネット商品のサイズ表を入力</h2>
+              </div>
+              <div class="flex bg-slate-100 p-0.5 rounded-lg text-xs">
+                <button type="button" id="mode-paste-btn" class="px-2.5 py-1 rounded-md font-medium bg-white text-slate-900 shadow-sm">表コピペ</button>
+                <button type="button" id="mode-manual-btn" class="px-2.5 py-1 rounded-md font-medium text-slate-500 hover:text-slate-900">1サイズ入力</button>
+              </div>
+            </div>
+
+            <!-- Paste Mode -->
+            <div id="input-mode-paste" class="space-y-3">
+              <div>
+                <label for="paste-product-name" class="block text-xs font-medium text-slate-600 mb-1">商品名・ショップメモ（任意）</label>
+                <input type="text" id="paste-product-name" value="ZOZO ヘビーコットン ボクシーTシャツ" placeholder="例：ZOZO ヘビーウェイトTシャツ" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" />
+              </div>
+              <div>
+                <div class="flex items-center justify-between mb-1">
+                  <label for="size-table-paste" class="text-xs font-medium text-slate-600">サイズ表をそのまま貼り付け</label>
+                  <div class="flex items-center gap-2">
+                    <button type="button" id="btn-load-sample-tops" class="text-[11px] font-medium text-indigo-600 hover:text-indigo-800">Tシャツ例</button>
+                    <span class="text-slate-300">|</span>
+                    <button type="button" id="btn-load-sample-pants" class="text-[11px] font-medium text-indigo-600 hover:text-indigo-800">パンツ例</button>
+                  </div>
+                </div>
+                <textarea id="size-table-paste" rows="5" class="w-full rounded-xl border border-slate-300 p-3 text-xs font-mono leading-relaxed focus:outline-none focus:ring-2 focus:ring-slate-900" placeholder="ZOZOTOWNのサイズ表をコピーして貼り付け..."></textarea>
+                <p class="text-[11px] text-slate-500 mt-1">※「肩幅 / 身幅 / 着丈 / そで丈（袖丈）」や「ウエスト / 股上 / 股下」などの表を自動認識します。</p>
+              </div>
+              <button type="button" id="btn-parse-check" class="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold transition flex items-center justify-center gap-2">
+                <i data-lucide="scan-search" class="w-4 h-4"></i>
+                <span>全サイズを一括判定する</span>
+              </button>
+            </div>
+
+            <!-- Manual Single Size Mode -->
+            <div id="input-mode-manual" class="hidden space-y-3">
+              <div class="grid grid-cols-3 gap-2.5">
+                <div class="col-span-2">
+                  <label for="manual-product-name" class="block text-xs font-medium text-slate-600 mb-1">商品名</label>
+                  <input type="text" id="manual-product-name" placeholder="例：オックスフォードシャツ" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" />
+                </div>
+                <div>
+                  <label for="manual-size-label" class="block text-xs font-medium text-slate-600 mb-1">サイズ</label>
+                  <input type="text" id="manual-size-label" value="L" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" />
+                </div>
+              </div>
+              <div id="manual-fields-grid" class="grid grid-cols-2 gap-2.5">
+                <!-- Populated dynamically based on category -->
+              </div>
+              <button type="button" id="btn-manual-check" class="w-full py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold transition flex items-center justify-center gap-2">
+                <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                <span>このサイズを判定する</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Results & Interactive Hemming Simulator -->
+        <div class="lg:col-span-7 space-y-5">
+          <!-- Best Recommendation Banner -->
+          <div id="best-result-banner" class="rounded-2xl bg-slate-900 text-white p-5 card-shadow">
+            <!-- Populated dynamically -->
+          </div>
+
+          <!-- Interactive Hemming Visual Simulator -->
+          <div id="hemming-sim-card" class="bg-white rounded-2xl border border-slate-200/80 p-5 card-shadow space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 class="text-sm font-bold text-slate-900 flex items-center gap-1.5">
+                  <i data-lucide="sliders-horizontal" class="w-4 h-4 text-indigo-600"></i>
+                  <span>お直し（丈詰め）リアルタイム・シミュレーター</span>
+                </h3>
+                <p class="text-xs text-slate-500 mt-0.5">気になるサイズを選んで、何cm丈詰めすれば自分の神サイズに一致するか確認できます。</p>
+              </div>
+              <div id="sim-size-pills" class="flex flex-wrap gap-1.5"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-center">
+              <!-- SVG Silhouette Comparison -->
+              <div class="sm:col-span-5 flex flex-col items-center justify-center bg-slate-50 rounded-xl p-4 border border-slate-200/70">
+                <div id="sim-svg-container" class="w-40 h-44 flex items-center justify-center"></div>
+                <div class="flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-[10px] text-slate-600 mt-2">
+                  <span class="inline-flex items-center gap-1 whitespace-nowrap"><span class="w-2.5 h-2.5 rounded-sm bg-slate-900 inline-block shrink-0"></span>選択サイズ</span>
+                  <span class="inline-flex items-center gap-1 whitespace-nowrap"><span class="w-2.5 h-2.5 rounded-sm border border-dashed border-amber-500 bg-amber-100 inline-block shrink-0"></span>神サイズ基準</span>
+                  <span class="inline-flex items-center gap-1 whitespace-nowrap"><span class="w-2.5 h-2.5 rounded-sm bg-indigo-500/30 border border-indigo-500 inline-block shrink-0"></span>丈詰め部分</span>
+                </div>
+              </div>
+
+              <!-- Simulator Controls & Readout -->
+              <div class="sm:col-span-7 space-y-3.5">
+                <div class="rounded-xl bg-slate-50 border border-slate-200/70 p-3.5 space-y-2.5">
+                  <div class="flex items-center justify-between">
+                    <span id="sim-slider-label" class="text-xs font-bold text-slate-800">着丈の丈詰め量</span>
+                    <span id="sim-hem-readout" class="text-sm font-bold text-indigo-700">0.0 cm</span>
+                  </div>
+                  <input type="range" id="sim-hem-slider" min="0" max="10" step="0.5" value="0" class="w-full cursor-pointer" />
+                  <div class="flex items-center justify-between text-[11px] text-slate-500">
+                    <span>そのまま (0cm)</span>
+                    <button type="button" id="btn-auto-hem" class="text-indigo-600 hover:text-indigo-800 font-semibold underline">神サイズに自動合わせ</button>
+                  </div>
+                </div>
+
+                <div id="sim-metrics-grid" class="grid grid-cols-2 gap-2.5">
+                  <!-- Dynamic metric comparison -->
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- All Sizes Comparison List -->
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <h3 class="text-sm font-bold text-slate-900">全サイズ比較結果</h3>
+              <span id="result-product-label" class="text-xs text-slate-500 truncate max-w-xs"></span>
+            </div>
+            <div id="size-results-list" class="space-y-3">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: ワードローブ管理 ==================== -->
+    <section id="view-wardrobe" class="hidden space-y-6">
+      <!-- KPI Summary Row -->
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
+        <div class="bg-white rounded-2xl border border-slate-200/80 p-4 card-shadow">
+          <div class="text-xs font-medium text-slate-500">登録アイテム総数</div>
+          <div id="kpi-total" class="text-2xl font-bold text-slate-900 mt-1">0</div>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200/80 p-4 card-shadow">
+          <div class="text-xs font-medium text-amber-700 flex items-center gap-1">
+            <i data-lucide="star" class="w-3.5 h-3.5 fill-amber-400 text-amber-500"></i>
+            <span>神サイズ基準服</span>
+          </div>
+          <div id="kpi-ref" class="text-2xl font-bold text-slate-900 mt-1">0</div>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200/80 p-4 card-shadow">
+          <div class="text-xs font-medium text-indigo-700 flex items-center gap-1">
+            <i data-lucide="scissors" class="w-3.5 h-3.5"></i>
+            <span>お直し（丈詰め）済</span>
+          </div>
+          <div id="kpi-altered" class="text-2xl font-bold text-slate-900 mt-1">0</div>
+        </div>
+        <div class="bg-white rounded-2xl border border-slate-200/80 p-4 card-shadow">
+          <div class="text-xs font-medium text-rose-700 flex items-center gap-1">
+            <i data-lucide="archive" class="w-3.5 h-3.5"></i>
+            <span>断捨離候補</span>
+          </div>
+          <div id="kpi-declutter" class="text-2xl font-bold text-rose-600 mt-1">0</div>
+        </div>
+      </div>
+
+      <!-- Filters -->
+      <div class="bg-white rounded-2xl border border-slate-200/80 p-4 card-shadow flex flex-col sm:flex-row gap-3 items-stretch sm:items-center justify-between">
+        <div class="flex flex-wrap gap-1.5" id="wardrobe-cat-filters">
+          <button type="button" data-cat="all" class="cat-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 text-white transition">すべて</button>
+          <button type="button" data-cat="tshirt" class="cat-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200 transition">Tシャツ・カットソー</button>
+          <button type="button" data-cat="shirt" class="cat-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200 transition">シャツ</button>
+          <button type="button" data-cat="outer" class="cat-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200 transition">アウター</button>
+          <button type="button" data-cat="pants" class="cat-filter-btn px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 text-slate-600 hover:bg-slate-200 transition">パンツ</button>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <select id="wardrobe-status-filter" class="rounded-xl border border-slate-300 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-700 focus:outline-none focus:ring-2 focus:ring-slate-900">
+            <option value="all">ステータス：すべて</option>
+            <option value="ref">★ 神サイズ基準服のみ</option>
+            <option value="altered">✂️ お直し済みのみ</option>
+            <option value="active">一軍（よく着る）</option>
+            <option value="hold">保留</option>
+            <option value="declutter">断捨離候補</option>
+          </select>
+          <div class="relative flex-1 sm:w-48">
+            <i data-lucide="search" class="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
+            <input type="text" id="wardrobe-search" placeholder="ブランド・服名..." class="w-full rounded-xl border border-slate-300 pl-8 pr-3 py-1.5 text-xs focus:outline-none focus:ring-2 focus:ring-slate-900" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Wardrobe Grid -->
+      <div id="wardrobe-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <!-- Populated dynamically -->
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: 断捨離・分析 ==================== -->
+    <section id="view-declutter" class="hidden space-y-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Category Chart -->
+        <div class="lg:col-span-5 bg-white rounded-2xl border border-slate-200/80 p-5 card-shadow space-y-3">
+          <h2 class="text-sm font-bold text-slate-900">カテゴリ別の所有バランス</h2>
+          <p class="text-xs text-slate-500">似たカテゴリの買いすぎ・偏りをひと目で確認できます。</p>
+          <div class="relative h-64">
+            <canvas id="category-chart"></canvas>
+          </div>
+        </div>
+
+        <!-- Declutter Recommendations -->
+        <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200/80 p-5 card-shadow space-y-4">
+          <div class="flex items-center justify-between">
+            <div>
+              <h2 class="text-sm font-bold text-slate-900">断捨離・見直し候補リスト</h2>
+              <p class="text-xs text-slate-500 mt-0.5">着用回数が少ない服（2回以下）や、すでに断捨離候補マークの付いた服を抽出しています。</p>
+            </div>
+            <span id="declutter-badge-count" class="text-xs font-bold px-2.5 py-1 rounded-full bg-rose-50 text-rose-700 border border-rose-200">0着</span>
+          </div>
+          <div id="declutter-list" class="space-y-3">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Backup & Restore -->
+      <div class="bg-white rounded-2xl border border-slate-200/80 p-5 card-shadow flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div>
+          <h3 class="text-sm font-bold text-slate-900">データのバックアップ（JSON保存・復元）</h3>
+          <p class="text-xs text-slate-500 mt-0.5">登録したワードローブや神サイズ設定をファイルとして書き出したり、別端末に読み込めます。</p>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <button type="button" id="btn-export-json" class="px-3.5 py-2 rounded-xl border border-slate-300 hover:bg-slate-50 text-xs font-semibold text-slate-700 transition flex items-center gap-1.5">
+            <i data-lucide="download" class="w-3.5 h-3.5"></i>
+            <span>JSON書き出し</span>
+          </button>
+          <label class="px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold transition flex items-center gap-1.5 cursor-pointer">
+            <i data-lucide="upload" class="w-3.5 h-3.5"></i>
+            <span>JSON読み込み</span>
+            <input type="file" id="input-import-json" accept=".json,application/json" class="hidden" />
+          </label>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== MODAL: 服の登録・編集 ==================== -->
+  <div id="garment-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 backdrop-blur-xs p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full max-h-[90vh] overflow-y-auto shadow-xl border border-slate-200">
+      <div class="sticky top-0 bg-white border-b border-slate-100 px-5 py-4 flex items-center justify-between z-10">
+        <h3 id="modal-title" class="text-base font-bold text-slate-900">新しい服を登録</h3>
+        <button type="button" id="btn-close-modal" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <form id="garment-form" class="p-5 space-y-4">
+        <input type="hidden" id="form-id" />
+
+        <!-- Photo & Color -->
+        <div class="flex items-center gap-4">
+          <div id="form-photo-preview" class="w-20 h-20 rounded-xl bg-slate-100 border border-slate-200 flex items-center justify-center overflow-hidden shrink-0">
+            <i data-lucide="shirt" class="w-8 h-8 text-slate-400"></i>
+          </div>
+          <div class="space-y-2 flex-1">
+            <label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-slate-300 text-xs font-semibold text-slate-700 hover:bg-slate-50 cursor-pointer">
+              <i data-lucide="camera" class="w-3.5 h-3.5"></i>
+              <span>服の写真を選ぶ（任意）</span>
+              <input type="file" id="form-photo-input" accept="image/*" class="hidden" />
+            </label>
+            <div class="flex items-center gap-2">
+              <span class="text-xs text-slate-500">イメージ色:</span>
+              <input type="color" id="form-color" value="#1e293b" class="w-7 h-7 rounded cursor-pointer border border-slate-200" />
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="form-category" class="block text-xs font-medium text-slate-700 mb-1">カテゴリ</label>
+            <select id="form-category" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-slate-900">
+              <option value="tshirt">Tシャツ・カットソー</option>
+              <option value="shirt">シャツ</option>
+              <option value="outer">アウター・ジャケット</option>
+              <option value="pants">パンツ</option>
+            </select>
+          </div>
+          <div>
+            <label for="form-size-tag" class="block text-xs font-medium text-slate-700 mb-1">表記サイズ</label>
+            <input type="text" id="form-size-tag" required placeholder="例：L / 48" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label for="form-name" class="block text-xs font-medium text-slate-700 mb-1">アイテム名 *</label>
+            <input type="text" id="form-name" required placeholder="例：ヘビーウェイトTシャツ" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" />
+          </div>
+          <div>
+            <label for="form-brand" class="block text-xs font-medium text-slate-700 mb-1">ブランド</label>
+            <input type="text" id="form-brand" placeholder="例：UNIQLO / UNITED ARROWS" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" />
+          </div>
+        </div>
+
+        <!-- Measurements -->
+        <div class="rounded-xl bg-slate-50 border border-slate-200/80 p-3.5 space-y-2.5">
+          <div class="text-xs font-bold text-slate-800">実寸サイズ（cm・お直し後の仕上がり寸法）</div>
+          <div id="form-measurements-grid" class="grid grid-cols-2 gap-2.5">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <!-- Alteration Info -->
+        <div class="rounded-xl bg-indigo-50/60 border border-indigo-200/70 p-3.5 space-y-2.5">
+          <label class="flex items-center gap-2 text-xs font-bold text-indigo-950 cursor-pointer">
+            <input type="checkbox" id="form-altered" class="w-4 h-4 rounded border-indigo-300 text-indigo-600 focus:ring-indigo-600" />
+            <span>お直し屋さんで丈詰め・調整したアイテム</span>
+          </label>
+          <div id="form-alter-details" class="hidden grid grid-cols-2 gap-2.5 pt-1">
+            <div>
+              <label for="form-hem-cm" class="block text-[11px] font-medium text-indigo-900 mb-1">丈詰めした長さ（cm）</label>
+              <input type="number" step="0.5" min="0" id="form-hem-cm" placeholder="例：3.5" class="w-full rounded-lg border border-indigo-200 bg-white px-2.5 py-1.5 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-600" />
+            </div>
+            <div>
+              <label for="form-alter-note" class="block text-[11px] font-medium text-indigo-900 mb-1">お直しメモ</label>
+              <input type="text" id="form-alter-note" placeholder="例：着丈を3.5cm詰め" class="w-full rounded-lg border border-indigo-200 bg-white px-2.5 py-1.5 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-600" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Flags & Status -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 items-center">
+          <label class="flex items-center gap-2 p-3 rounded-xl border border-amber-200 bg-amber-50/70 cursor-pointer">
+            <input type="checkbox" id="form-is-ref" class="w-4 h-4 rounded border-amber-400 text-amber-600 focus:ring-amber-500" />
+            <span class="text-xs font-bold text-amber-900">★ 神サイズ基準服にする</span>
+          </label>
+          <div>
+            <label for="form-status" class="block text-xs font-medium text-slate-700 mb-1">ステータス</label>
+            <select id="form-status" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-slate-900">
+              <option value="active">一軍（よく着る）</option>
+              <option value="hold">保留（様子見）</option>
+              <option value="declutter">断捨離候補</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="form-memo" class="block text-xs font-medium text-slate-700 mb-1">メモ（着心地・断捨離理由など）</label>
+          <input type="text" id="form-memo" placeholder="例：肩幅ジャストで一番シルエットが良い" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" />
+        </div>
+
+        <div class="flex items-center justify-between pt-2 border-t border-slate-100">
+          <button type="button" id="btn-delete-garment" class="hidden px-3.5 py-2 rounded-xl text-xs font-semibold text-rose-600 hover:bg-rose-50 transition">この服を削除</button>
+          <div class="flex items-center gap-2 ml-auto">
+            <button type="button" id="btn-cancel-modal" class="px-4 py-2 rounded-xl border border-slate-300 text-xs font-semibold text-slate-700 hover:bg-slate-50 transition">キャンセル</button>
+            <button type="submit" class="px-5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold transition">保存する</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 space-y-2 pointer-events-none"></div>
+
+  <script>
+    (() => {
+      const STORAGE_KEY = 'myfit_closet_v1';
+
+      const CATEGORY_META = {
+        tshirt: { label: 'Tシャツ・カットソー', type: 'tops' },
+        shirt: { label: 'シャツ', type: 'tops' },
+        outer: { label: 'アウター・ジャケット', type: 'tops' },
+        pants: { label: 'パンツ', type: 'pants' }
+      };
+
+      const TOPS_FIELDS = [
+        { key: 'shoulder', label: '肩幅', priority: true, defaultMin: -1.0, defaultMax: 1.5 },
+        { key: 'width', label: '身幅', priority: false, defaultMin: -1.5, defaultMax: 3.0 },
+        { key: 'length', label: '着丈', priority: false, defaultMin: -2.0, defaultMax: 2.0, hemmable: true },
+        { key: 'sleeve', label: '袖丈', priority: false, defaultMin: -1.5, defaultMax: 2.0 }
+      ];
+
+      const PANTS_FIELDS = [
+        { key: 'waist', label: 'ウエスト', priority: true, defaultMin: -1.5, defaultMax: 2.5 },
+        { key: 'rise', label: '股上', priority: false, defaultMin: -2.0, defaultMax: 2.0 },
+        { key: 'inseam', label: '股下', priority: false, defaultMin: -1.5, defaultMax: 1.5, hemmable: true },
+        { key: 'thigh', label: 'ワタリ（もも周り）', priority: false, defaultMin: -1.5, defaultMax: 2.5 }
+      ];
+
+      const SAMPLE_GARMENTS = [
+        {
+          id: 'g-1',
+          name: 'ヘビーウェイト クルーネックT',
+          brand: 'サンプル基準服',
+          category: 'tshirt',
+          sizeTag: 'L',
+          color: '#f1f5f9',
+          photo: '',
+          isRef: true,
+          altered: true,
+          hemCm: 3.5,
+          alterNote: '着丈を3.5cm丈詰め（元71.0cm）',
+          status: 'active',
+          wearCount: 18,
+          lastWorn: '2026-12-14',
+          memo: '肩幅にLを合わせて丈詰め。一番バランスが良い神サイズ。',
+          measurements: { shoulder: 48.0, width: 55.0, length: 67.5, sleeve: 23.0 }
+        },
+        {
+          id: 'g-2',
+          name: 'オックスフォード BDシャツ',
+          brand: 'サンプル基準服',
+          category: 'shirt',
+          sizeTag: 'L',
+          color: '#bae6fd',
+          photo: '',
+          isRef: true,
+          altered: false,
+          hemCm: 0,
+          alterNote: '',
+          status: 'active',
+          wearCount: 12,
+          lastWorn: '2026-12-10',
+          memo: '肩の落ち感が自然でオンオフ兼用できる。',
+          measurements: { shoulder: 47.5, width: 56.0, length: 72.0, sleeve: 61.0 }
+        },
+        {
+          id: 'g-3',
+          name: 'ウール テーラードジャケット',
+          brand: 'サンプル基準服',
+          category: 'outer',
+          sizeTag: '48',
+          color: '#1e293b',
+          photo: '',
+          isRef: true,
+          altered: true,
+          hemCm: 1.5,
+          alterNote: '袖丈を1.5cm詰め',
+          status: 'active',
+          wearCount: 9,
+          lastWorn: '2026-12-08',
+          memo: '肩のラインが綺麗に出るジャストジャケット。',
+          measurements: { shoulder: 46.5, width: 53.0, length: 70.5, sleeve: 60.5 }
+        },
+        {
+          id: 'g-4',
+          name: 'テーパード スラックス',
+          brand: 'サンプル基準服',
+          category: 'pants',
+          sizeTag: 'L',
+          color: '#334155',
+          photo: '',
+          isRef: true,
+          altered: true,
+          hemCm: 4.0,
+          alterNote: '股下を4.0cm裾上げ',
+          status: 'active',
+          wearCount: 15,
+          lastWorn: '2026-12-12',
+          memo: 'ノークッションで綺麗に決まる。',
+          measurements: { waist: 82.0, rise: 27.5, inseam: 71.0, thigh: 32.5 }
+        },
+        {
+          id: 'g-5',
+          name: 'ボーダー ロングスリーブT',
+          brand: 'Select Shop',
+          category: 'tshirt',
+          sizeTag: 'M',
+          color: '#0f172a',
+          photo: '',
+          isRef: false,
+          altered: false,
+          hemCm: 0,
+          alterNote: '',
+          status: 'declutter',
+          wearCount: 1,
+          lastWorn: '2026-04-18',
+          memo: '着丈は良いが肩幅がやや窮屈で手が伸びない。',
+          measurements: { shoulder: 44.0, width: 51.0, length: 66.5, sleeve: 58.0 }
+        },
+        {
+          id: 'g-6',
+          name: 'ナイロン マウンテンパーカー',
+          brand: 'Outdoor Brand',
+          category: 'outer',
+          sizeTag: 'L',
+          color: '#3f6212',
+          photo: '',
+          isRef: false,
+          altered: false,
+          hemCm: 0,
+          alterNote: '',
+          status: 'hold',
+          wearCount: 2,
+          lastWorn: '2026-03-22',
+          memo: '色合わせが難しく今年ほとんど着ていない。',
+          measurements: { shoulder: 49.0, width: 59.0, length: 72.0, sleeve: 63.0 }
+        }
+      ];
+
+      const SAMPLE_PASTE_TOPS = `サイズ\t身幅\t肩幅\t着丈\tそで丈
+S\t50\t43\t66\t21
+M\t53\t45.5\t68.5\t22
+L\t56\t48.5\t71.5\t23.5
+XL\t59.5\t51.5\t74.5\t25`;
+
+      const SAMPLE_PASTE_PANTS = `サイズ\tウエスト\t股上\t股下\tもも周り
+M\t78\t27\t72\t31
+L\t83\t28\t75\t33
+XL\t88\t29\t76\t35`;
+
+      let state = {
+        activeTab: 'checker',
+        garments: [],
+        selectedRefId: 'g-1',
+        allowHemming: true,
+        maxHemCm: 6.0,
+        allowSleeveHem: false,
+        tolerances: {
+          shoulder: { min: -1.0, max: 1.5 },
+          width: { min: -1.5, max: 3.0 },
+          length: { min: -2.0, max: 2.0 },
+          sleeve: { min: -1.5, max: 2.0 },
+          waist: { min: -1.5, max: 2.5 },
+          rise: { min: -2.0, max: 2.0 },
+          inseam: { min: -1.5, max: 1.5 },
+          thigh: { min: -1.5, max: 2.5 }
+        },
+        inputMode: 'paste',
+        productName: 'ZOZO ヘビーコットン ボクシーTシャツ',
+        candidateSizes: [],
+        selectedSimIndex: 0,
+        simHemCm: 0,
+        wardrobeCatFilter: 'all',
+        wardrobeStatusFilter: 'all',
+        wardrobeSearch: '',
+        tempPhotoData: ''
+      };
+
+      let categoryChart = null;
+
+      // ---- Persistence ----
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed.garments) && parsed.garments.length > 0) {
+              state.garments = parsed.garments;
+            } else {
+              state.garments = JSON.parse(JSON.stringify(SAMPLE_GARMENTS));
+            }
+            if (parsed.tolerances) {
+              state.tolerances = { ...state.tolerances, ...parsed.tolerances };
+            }
+            if (typeof parsed.allowHemming === 'boolean') state.allowHemming = parsed.allowHemming;
+            if (typeof parsed.maxHemCm === 'number') state.maxHemCm = parsed.maxHemCm;
+            if (typeof parsed.allowSleeveHem === 'boolean') state.allowSleeveHem = parsed.allowSleeveHem;
+          } else {
+            state.garments = JSON.parse(JSON.stringify(SAMPLE_GARMENTS));
+          }
+        } catch (e) {
+          state.garments = JSON.parse(JSON.stringify(SAMPLE_GARMENTS));
+        }
+        ensureValidRefSelection();
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({
+            garments: state.garments,
+            tolerances: state.tolerances,
+            allowHemming: state.allowHemming,
+            maxHemCm: state.maxHemCm,
+            allowSleeveHem: state.allowSleeveHem
+          }));
+        } catch (e) {
+          // Ignore quota or storage restriction in sandbox
+        }
+      }
+
+      function ensureValidRefSelection() {
+        const refs = getReferenceGarments();
+        if (!refs.find(g => g.id === state.selectedRefId)) {
+          state.selectedRefId = refs.length ? refs[0].id : (state.garments[0]?.id || '');
+        }
+      }
+
+      function getReferenceGarments() {
+        const refs = state.garments.filter(g => g.isRef);
+        return refs.length ? refs : state.garments;
+      }
+
+      function getSelectedRef() {
+        return state.garments.find(g => g.id === state.selectedRefId) || getReferenceGarments()[0] || null;
+      }
+
+      function getFieldsForCategory(cat) {
+        return (CATEGORY_META[cat]?.type === 'pants') ? PANTS_FIELDS : TOPS_FIELDS;
+      }
+
+      // ---- Toast ----
+      function showToast(message, type = 'info') {
+        const container = document.getElementById('toast-container');
+        const el = document.createElement('div');
+        const colors = type === 'success'
+          ? 'bg-emerald-900 text-white'
+          : type === 'warn'
+          ? 'bg-amber-900 text-white'
+          : 'bg-slate-900 text-white';
+        el.className = `toast-enter pointer-events-auto px-4 py-2.5 rounded-xl text-xs font-medium shadow-lg flex items-center gap-2 ${colors}`;
+        el.textContent = message;
+        container.appendChild(el);
+        setTimeout(() => {
+          el.style.opacity = '0';
+          el.style.transition = 'opacity 0.25s';
+          setTimeout(() => el.remove(), 260);
+        }, 2600);
+      }
+
+      // ---- Size Table Parser ----
+      function parseSizeTable(text, category) {
+        const lines = text
+          .split(/\r?\n/)
+          .map(l => l.trim())
+          .filter(Boolean);
+        if (lines.length < 2) return [];
+
+        const isPants = CATEGORY_META[category]?.type === 'pants';
+        const keyMap = isPants
+          ? [
+              { key: 'waist', patterns: ['ウエスト', 'waist'] },
+              { key: 'rise', patterns: ['股上', 'rise'] },
+              { key: 'inseam', patterns: ['股下', 'inseam'] },
+              { key: 'thigh', patterns: ['もも', 'ワタリ', 'わたり', '渡り', 'thigh'] }
+            ]
+          : [
+              { key: 'shoulder', patterns: ['肩幅', 'shoulder'] },
+              { key: 'width', patterns: ['身幅', 'チェスト', 'バスト', '胸囲', 'width'] },
+              { key: 'length', patterns: ['着丈', '総丈', '身丈', 'length'] },
+              { key: 'sleeve', patterns: ['そで丈', '袖丈', 'sleeve'] }
+            ];
+
+        const headerCols = lines[0].split(/[\t,，|]+|\s{2,}|\s+/).map(c => c.trim());
+        const colToKey = {};
+        headerCols.forEach((col, idx) => {
+          const lower = col.toLowerCase();
+          for (const item of keyMap) {
+            if (item.patterns.some(p => lower.includes(p))) {
+              colToKey[idx] = item.key;
+              break;
+            }
+          }
+        });
+
+        // If header didn't include "サイズ" column, detect offset
+        const results = [];
+        for (let i = 1; i < lines.length; i++) {
+          const cols = lines[i].split(/[\t,，|]+|\s{2,}|\s+/).map(c => c.trim());
+          if (cols.length < 2) continue;
+          const sizeLabel = cols[0];
+          const measurements = {};
+          let matchedCount = 0;
+
+          Object.entries(colToKey).forEach(([colIdxStr, key]) => {
+            const colIdx = Number(colIdxStr);
+            const rawVal = cols[colIdx];
+            if (rawVal !== undefined) {
+              const num = parseFloat(rawVal.replace(/[^0-9.\-]/g, ''));
+              if (!isNaN(num)) {
+                measurements[key] = num;
+                matchedCount++;
+              }
+            }
+          });
+
+          if (matchedCount > 0) {
+            results.push({ sizeLabel, measurements });
+          }
+        }
+        return results;
+      }
+
+      // ---- Evaluation Engine ----
+      function evaluateCandidate(candidate, refGarment) {
+        const fields = getFieldsForCategory(refGarment.category);
+        const isPants = CATEGORY_META[refGarment.category]?.type === 'pants';
+        const hemKey = isPants ? 'inseam' : 'length';
+
+        const breakdown = [];
+        let priorityFailed = false;
+        let nonHemFailed = false;
+        let needsHem = false;
+        let recommendedHemCm = 0;
+        let hemExceedsLimit = false;
+        let totalPenalty = 0;
+
+        for (const f of fields) {
+          const candVal = candidate.measurements[f.key];
+          const refVal = refGarment.measurements[f.key];
+          if (typeof candVal !== 'number' || typeof refVal !== 'number') continue;
+
+          const diff = Number((candVal - refVal).toFixed(1));
+          const tol = state.tolerances[f.key] || { min: f.defaultMin, max: f.defaultMax };
+
+          let status = 'ok'; // ok, hem_ok, warn, ng
+          let note = 'ジャスト';
+
+          if (diff >= tol.min && diff <= tol.max) {
+            status = 'ok';
+            note = '◎ ジャスト';
+            totalPenalty += Math.abs(diff) * (f.priority ? 1.5 : 0.8);
+          } else if (f.key === hemKey && state.allowHemming && diff > tol.max) {
+            const hemNeeded = Number(Math.max(0, diff).toFixed(1));
+            if (hemNeeded <= state.maxHemCm) {
+              status = 'hem_ok';
+              needsHem = true;
+              recommendedHemCm = hemNeeded;
+              note = `✂️ -${hemNeeded.toFixed(1)}cm丈詰めで◎`;
+              totalPenalty += 2.2 + hemNeeded * 0.2;
+            } else {
+              status = 'ng';
+              hemExceedsLimit = true;
+              note = `長すぎ（要 -${hemNeeded.toFixed(1)}cm）`;
+              totalPenalty += 12 + Math.abs(diff);
+            }
+          } else if (f.key === 'sleeve' && !isPants && state.allowSleeveHem && diff > tol.max && diff <= 4.0) {
+            status = 'hem_ok';
+            needsHem = true;
+            note = `✂️ 袖 -${diff.toFixed(1)}cm詰めで◎`;
+            totalPenalty += 2.5;
+          } else {
+            const overBy = diff < tol.min ? (tol.min - diff) : (diff - tol.max);
+            if (f.priority) {
+              priorityFailed = true;
+              status = diff < tol.min ? 'ng' : (overBy <= 1.5 ? 'warn' : 'ng');
+              note = diff < tol.min ? '狭い・窮屈' : 'やや広め';
+              totalPenalty += 15 + overBy * 4;
+            } else {
+              nonHemFailed = true;
+              status = overBy <= 2.0 ? 'warn' : 'ng';
+              note = diff < tol.min ? 'ややタイト/短め' : 'やや大きめ/長め';
+              totalPenalty += 6 + overBy * 2;
+            }
+          }
+
+          breakdown.push({
+            key: f.key,
+            label: f.label,
+            priority: !!f.priority,
+            candVal,
+            refVal,
+            diff,
+            status,
+            note
+          });
+        }
+
+        let grade = 'just'; // just, hem_just, ok, ng
+        let badgeText = '◎ ジャストサイズ';
+        let summaryText = 'そのまま着て神サイズに非常に近いバランスです。';
+
+        if (!priorityFailed && !nonHemFailed && !hemExceedsLimit) {
+          if (needsHem) {
+            grade = 'hem_just';
+            badgeText = `✂️ 丈詰め前提で◎`;
+            const targetLabel = isPants ? '股下' : '着丈';
+            summaryText = recommendedHemCm > 0
+              ? `肩幅・身幅が理想値！お直しで${targetLabel}を約 ${recommendedHemCm.toFixed(1)}cm 詰めれば神サイズになります。`
+              : 'シルエットは理想値。袖のお直しでジャストになります。';
+          } else {
+            grade = 'just';
+            badgeText = '◎ そのままジャスト';
+            summaryText = 'お直し不要で、基準服に近い理想的なフィット感です。';
+          }
+        } else if (!priorityFailed && !hemExceedsLimit) {
+          grade = 'ok';
+          badgeText = '◯ 許容範囲';
+          summaryText = needsHem
+            ? `重要部位は合っています。丈詰め（約${recommendedHemCm.toFixed(1)}cm）とゆとり感の好み次第で候補になります。`
+            : '重要部位は合っていますが、一部にややゆとり・タイトさがあります。';
+        } else {
+          grade = 'ng';
+          const pField = breakdown.find(b => b.priority);
+          badgeText = pField && pField.diff < 0 ? '△ 肩幅・基準が狭い' : '△ サイズ不一致';
+          summaryText = pField && pField.diff < 0
+            ? `${pField.label}が基準より ${Math.abs(pField.diff).toFixed(1)}cm 狭いため、窮屈になりやすいサイズです。`
+            : '基準服との差が大きく、別のサイズをおすすめします。';
+        }
+
+        const score = Math.max(10, Math.min(100, Math.round(100 - totalPenalty * 2.4)));
+        return {
+          sizeLabel: candidate.sizeLabel,
+          measurements: candidate.measurements,
+          breakdown,
+          grade,
+          badgeText,
+          summaryText,
+          recommendedHemCm,
+          score
+        };
+      }
+
+      // ---- SVG Garment Illustration ----
+      function renderGarmentSVG(category, colorHex) {
+        const fill = colorHex || '#cbd5e1';
+        const stroke = '#334155';
+        if (category === 'pants') {
+          return `
+            <svg viewBox="0 0 120 120" class="w-16 h-16 drop-shadow-xs">
+              <path d="M35 15 H85 L92 105 H68 L60 52 L52 105 H28 Z" fill="${fill}" stroke="${stroke}" stroke-width="2.5" stroke-linejoin="round"/>
+              <line x1="35" y1="24" x2="85" y2="24" stroke="${stroke}" stroke-width="1.5" stroke-opacity="0.4"/>
+            </svg>`;
+        }
+        if (category === 'shirt' || category === 'outer') {
+          return `
+            <svg viewBox="0 0 120 120" class="w-16 h-16 drop-shadow-xs">
+              <path d="M38 18 L60 26 L82 18 L106 38 L94 56 L84 48 V104 H36 V48 L26 56 L14 38 Z" fill="${fill}" stroke="${stroke}" stroke-width="2.5" stroke-linejoin="round"/>
+              <line x1="60" y1="26" x2="60" y2="104" stroke="${stroke}" stroke-width="1.5" stroke-opacity="0.45"/>
+            </svg>`;
+        }
+        return `
+          <svg viewBox="0 0 120 120" class="w-16 h-16 drop-shadow-xs">
+            <path d="M40 20 Q60 32 80 20 L104 38 L92 54 L82 46 V102 H38 V46 L28 54 L16 38 Z" fill="${fill}" stroke="${stroke}" stroke-width="2.5" stroke-linejoin="round"/>
+          </svg>`;
+      }
+
+      // ---- Simulator Silhouette SVG ----
+      function renderSimSVG(refGarment, evaluated, hemCm) {
+        const isPants = CATEGORY_META[refGarment.category]?.type === 'pants';
+        if (isPants) {
+          const refInseam = refGarment.measurements.inseam || 71;
+          const candInseam = evaluated.measurements.inseam || 75;
+          const afterInseam = Math.max(40, candInseam - hemCm);
+          const scale = 1.45;
+          const refH = Math.min(130, Math.max(70, refInseam * scale));
+          const candH = Math.min(145, Math.max(70, candInseam * scale));
+          const afterH = Math.min(145, Math.max(60, afterInseam * scale));
+          const topY = 14;
+          return `
+            <svg viewBox="0 0 140 165" class="w-full h-full">
+              <!-- Hemmed off portion -->
+              ${hemCm > 0 ? `<rect x="34" y="${topY + afterH}" width="72" height="${Math.max(0, candH - afterH)}" fill="#6366f1" fill-opacity="0.28" stroke="#6366f1" stroke-dasharray="3 2" stroke-width="1.2" rx="2"/>` : ''}
+              <!-- Active Pants -->
+              <path d="M38 ${topY} H102 L106 ${topY + afterH} H77 L70 ${topY + 42} L63 ${topY + afterH} H34 Z" fill="#0f172a" fill-opacity="0.88" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
+              <!-- Reference Hem Line -->
+              <line x1="22" y1="${topY + refH}" x2="118" y2="${topY + refH}" stroke="#f59e0b" stroke-width="2" stroke-dasharray="4 3"/>
+              <text x="70" y="${topY + refH - 5}" text-anchor="middle" font-size="8" font-weight="700" fill="#d97706">基準 ${refInseam}cm</text>
+            </svg>`;
+        } else {
+          const refLen = refGarment.measurements.length || 67.5;
+          const candLen = evaluated.measurements.length || 71.5;
+          const afterLen = Math.max(45, candLen - hemCm);
+          const refSh = refGarment.measurements.shoulder || 48;
+          const candSh = evaluated.measurements.shoulder || 48.5;
+
+          const topY = 16;
+          const lenScale = 1.65;
+          const refH = Math.min(130, Math.max(75, refLen * lenScale));
+          const candH = Math.min(142, Math.max(75, candLen * lenScale));
+          const afterH = Math.min(142, Math.max(65, afterLen * lenScale));
+
+          const shDiffPx = Math.max(-10, Math.min(10, (candSh - refSh) * 2.2));
+          const leftX = 36 - shDiffPx / 2;
+          const rightX = 104 + shDiffPx / 2;
+
+          return `
+            <svg viewBox="0 0 140 165" class="w-full h-full">
+              <!-- Hemmed off portion -->
+              ${hemCm > 0 ? `<rect x="${leftX}" y="${topY + afterH}" width="${rightX - leftX}" height="${Math.max(0, candH - afterH)}" fill="#6366f1" fill-opacity="0.28" stroke="#6366f1" stroke-dasharray="3 2" stroke-width="1.2" rx="2"/>` : ''}
+              <!-- Active Tops -->
+              <path d="M52 ${topY} Q70 ${topY + 12} 88 ${topY} L${rightX + 20} ${topY + 18} L${rightX + 10} ${topY + 34} L${rightX} ${topY + 26} V${topY + afterH} H${leftX} V${topY + 26} L${leftX - 10} ${topY + 34} L${leftX - 20} ${topY + 18} Z" fill="#0f172a" fill-opacity="0.88" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
+              <!-- Reference Length Dashed Box -->
+              <rect x="36" y="${topY + 2}" width="68" height="${refH - 2}" fill="none" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="4 3" rx="3"/>
+              <text x="70" y="${topY + refH - 5}" text-anchor="middle" font-size="8" font-weight="700" fill="#fbbf24">基準 ${refLen}cm</text>
+            </svg>`;
+        }
+      }
+
+      // ---- Rendering: Tab 1 (Checker) ----
+      function renderChecker() {
+        const ref = getSelectedRef();
+        const selectEl = document.getElementById('ref-select');
+        const refs = getReferenceGarments();
+
+        selectEl.innerHTML = refs.map(g => {
+          const catLabel = CATEGORY_META[g.category]?.label || g.category;
+          const star = g.isRef ? '★ ' : '';
+          return `<option value="${g.id}" ${g.id === ref?.id ? 'selected' : ''}>${star}${g.name}（${catLabel} / ${g.sizeTag}）</option>`;
+        }).join('');
+
+        if (!ref) return;
+
+        const isPants = CATEGORY_META[ref.category]?.type === 'pants';
+        const fields = getFieldsForCategory(ref.category);
+
+        // Reference Summary Box
+        const summaryBox = document.getElementById('ref-summary-box');
+        summaryBox.innerHTML = `
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-bold text-slate-800">${ref.name}</span>
+            ${ref.altered ? `<span class="text-[11px] font-semibold px-2 py-0.5 rounded-md bg-indigo-100 text-indigo-800">✂️ ${ref.alterNote || `丈詰め -${ref.hemCm}cm`}</span>` : ''}
+          </div>
+          <div class="grid grid-cols-4 gap-1.5 text-center">
+            ${fields.map(f => `
+              <div class="bg-white rounded-lg p-2 border border-slate-200/70">
+                <div class="text-[10px] text-slate-500">${f.label}${f.priority ? '<span class="text-amber-600 font-bold">*</span>' : ''}</div>
+                <div class="text-xs font-bold text-slate-900 mt-0.5">${ref.measurements[f.key] ?? '-'}<span class="text-[10px] font-normal text-slate-400">cm</span></div>
+              </div>
+            `).join('')}
+          </div>
+        `;
+
+        // Update hemming labels for tops vs pants
+        document.getElementById('hemming-label').textContent = isPants
+          ? '許容する最大裾上げ幅（股下）'
+          : '許容する最大丈詰め幅（着丈）';
+        document.getElementById('hemming-max-val').textContent = `最大 -${state.maxHemCm.toFixed(1)} cm`;
+        document.getElementById('hemming-max-range').value = state.maxHemCm;
+        document.getElementById('toggle-hemming').checked = state.allowHemming;
+        document.getElementById('hemming-controls').classList.toggle('opacity-40', !state.allowHemming);
+        document.getElementById('hemming-controls').classList.toggle('pointer-events-none', !state.allowHemming);
+        document.getElementById('sleeve-hem-wrap').classList.toggle('hidden', isPants);
+        document.getElementById('toggle-sleeve-hem').checked = state.allowSleeveHem;
+
+        // Tolerance inputs
+        const tolContainer = document.getElementById('tolerance-inputs');
+        tolContainer.innerHTML = fields.map(f => {
+          const t = state.tolerances[f.key] || { min: f.defaultMin, max: f.defaultMax };
+          return `
+            <div class="bg-slate-50 rounded-xl p-2.5 border border-slate-200/70 space-y-1.5">
+              <div class="font-bold text-slate-800">${f.label} ${f.priority ? '<span class="text-[10px] text-amber-600">(最重要)</span>' : ''}</div>
+              <div class="flex items-center gap-1.5">
+                <input type="number" step="0.5" data-tol-key="${f.key}" data-tol-bound="min" value="${t.min}" class="w-full rounded-lg border border-slate-300 bg-white px-2 py-1 text-xs text-center" />
+                <span class="text-slate-400">〜</span>
+                <input type="number" step="0.5" data-tol-key="${f.key}" data-tol-bound="max" value="${t.max}" class="w-full rounded-lg border border-slate-300 bg-white px-2 py-1 text-xs text-center" />
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        // Manual input fields
+        const manualGrid = document.getElementById('manual-fields-grid');
+        manualGrid.innerHTML = fields.map(f => `
+          <div>
+            <label class="block text-xs font-medium text-slate-600 mb-1">${f.label} (cm)</label>
+            <input type="number" step="0.5" id="manual-field-${f.key}" value="${ref.measurements[f.key] ?? ''}" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" />
+          </div>
+        `).join('');
+
+        renderEvaluationResults();
+      }
+
+      function renderEvaluationResults() {
+        const ref = getSelectedRef();
+        const banner = document.getElementById('best-result-banner');
+        const listEl = document.getElementById('size-results-list');
+        const simCard = document.getElementById('hemming-sim-card');
+        document.getElementById('result-product-label').textContent = state.productName || '';
+
+        if (!ref || state.candidateSizes.length === 0) {
+          banner.innerHTML = `
+            <div class="text-sm font-bold">サイズ表を入力すると、ここにベストサイズが表示されます</div>
+            <p class="text-xs text-slate-300 mt-1">左の「サイズ表をそのまま貼り付け」からZOZOTOWN等の表をコピペしてみてください。</p>
+          `;
+          simCard.classList.add('hidden');
+          listEl.innerHTML = '';
+          return;
+        }
+
+        const evaluated = state.candidateSizes.map(c => evaluateCandidate(c, ref));
+        const sorted = [...evaluated].sort((a, b) => b.score - a.score);
+        const best = sorted[0];
+
+        // Banner
+        const badgeStyle = best.grade === 'just'
+          ? 'bg-emerald-400/20 text-emerald-300 border-emerald-400/40'
+          : best.grade === 'hem_just'
+          ? 'bg-indigo-400/25 text-indigo-200 border-indigo-400/40'
+          : best.grade === 'ok'
+          ? 'bg-amber-400/20 text-amber-200 border-amber-400/40'
+          : 'bg-rose-400/20 text-rose-200 border-rose-400/40';
+
+        banner.innerHTML = `
+          <div class="flex flex-wrap items-start justify-between gap-3">
+            <div class="space-y-1.5">
+              <div class="inline-flex items-center gap-1.5 text-xs font-bold px-2.5 py-1 rounded-full border ${badgeStyle}">
+                <span>${best.badgeText}</span>
+              </div>
+              <h2 class="text-lg sm:text-xl font-bold tracking-tight">
+                一番おすすめは <span class="text-amber-300 underline decoration-amber-300/50 underline-offset-4">${best.sizeLabel} サイズ</span>（一致度 ${best.score}%）
+              </h2>
+              <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">${best.summaryText}</p>
+            </div>
+          </div>
+        `;
+
+        // Simulator
+        simCard.classList.remove('hidden');
+        if (state.selectedSimIndex >= evaluated.length) {
+          state.selectedSimIndex = evaluated.findIndex(e => e.sizeLabel === best.sizeLabel);
+          if (state.selectedSimIndex < 0) state.selectedSimIndex = 0;
+        }
+        renderSimulator(ref, evaluated);
+
+        // Cards List
+        listEl.innerHTML = evaluated.map((item, idx) => {
+          const isBest = item.sizeLabel === best.sizeLabel;
+          const borderCls = isBest
+            ? (item.grade === 'hem_just' ? 'border-indigo-400 ring-1 ring-indigo-200' : 'border-emerald-400 ring-1 ring-emerald-200')
+            : 'border-slate-200/80';
+          const pillCls = item.grade === 'just'
+            ? 'bg-emerald-50 text-emerald-800 border-emerald-200'
+            : item.grade === 'hem_just'
+            ? 'bg-indigo-50 text-indigo-800 border-indigo-200'
+            : item.grade === 'ok'
+            ? 'bg-amber-50 text-amber-800 border-amber-200'
+            : 'bg-rose-50 text-rose-800 border-rose-200';
+
+          return `
+            <div class="bg-white rounded-2xl border ${borderCls} p-4 card-shadow space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2.5">
+                  <span class="px-3 py-1 rounded-xl bg-slate-900 text-white text-sm font-bold">${item.sizeLabel}</span>
+                  <span class="text-xs font-bold px-2.5 py-1 rounded-full border ${pillCls}">${item.badgeText}</span>
+                  ${isBest ? '<span class="text-[11px] font-bold text-amber-600">★ BEST</span>' : ''}
+                </div>
+                <div class="flex items-center gap-2">
+                  <button type="button" data-sim-pick="${idx}" class="text-xs font-semibold text-indigo-600 hover:text-indigo-800 px-2.5 py-1 rounded-lg bg-indigo-50 hover:bg-indigo-100 transition">丈詰め試算</button>
+                  <button type="button" data-save-cand="${idx}" class="text-xs font-semibold text-slate-600 hover:text-slate-900 px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 transition">手持ちに保存</button>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                ${item.breakdown.map(b => {
+                  const diffSign = b.diff > 0 ? `+${b.diff.toFixed(1)}` : b.diff.toFixed(1);
+                  const chipColor = b.status === 'ok'
+                    ? 'bg-emerald-50/70 border-emerald-200 text-emerald-900'
+                    : b.status === 'hem_ok'
+                    ? 'bg-indigo-50/70 border-indigo-200 text-indigo-900'
+                    : b.status === 'warn'
+                    ? 'bg-amber-50/70 border-amber-200 text-amber-900'
+                    : 'bg-rose-50/70 border-rose-200 text-rose-900';
+                  return `
+                    <div class="rounded-xl border p-2.5 ${chipColor}">
+                      <div class="flex items-center justify-between text-[11px] opacity-80">
+                        <span class="font-medium">${b.label}${b.priority ? '★' : ''}</span>
+                        <span class="font-bold">${diffSign}cm</span>
+                      </div>
+                      <div class="text-sm font-bold mt-0.5">${b.candVal}<span class="text-[11px] font-normal">cm</span></div>
+                      <div class="text-[10px] font-semibold mt-1 truncate">${b.note}</div>
+                    </div>
+                  `;
+                }).join('')}
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      function renderSimulator(ref, evaluatedList) {
+        const current = evaluatedList[state.selectedSimIndex] || evaluatedList[0];
+        if (!current) return;
+
+        const isPants = CATEGORY_META[ref.category]?.type === 'pants';
+        const hemKey = isPants ? 'inseam' : 'length';
+        const hemLabel = isPants ? '股下の裾上げ量' : '着丈の丈詰め量';
+
+        document.getElementById('sim-slider-label').textContent = hemLabel;
+        document.getElementById('sim-size-pills').innerHTML = evaluatedList.map((e, i) => `
+          <button type="button" data-sim-pill="${i}" class="px-2.5 py-1 rounded-lg text-xs font-bold transition ${i === state.selectedSimIndex ? 'bg-slate-900 text-white' : 'bg-slate-100 text-slate-600 hover:bg-slate-200'}">
+            ${e.sizeLabel}
+          </button>
+        `).join('');
+
+        const slider = document.getElementById('sim-hem-slider');
+        slider.value = state.simHemCm;
+        document.getElementById('sim-hem-readout').textContent = state.simHemCm > 0 ? `-${state.simHemCm.toFixed(1)} cm` : '0.0 cm（そのまま）';
+
+        document.getElementById('sim-svg-container').innerHTML = renderSimSVG(ref, current, state.simHemCm);
+
+        const refHemVal = ref.measurements[hemKey] || 0;
+        const origHemVal = current.measurements[hemKey] || 0;
+        const afterHemVal = Number((origHemVal - state.simHemCm).toFixed(1));
+        const afterDiff = Number((afterHemVal - refHemVal).toFixed(1));
+        const tol = state.tolerances[hemKey] || { min: -2, max: 2 };
+        const isJustAfter = afterDiff >= tol.min && afterDiff <= tol.max;
+
+        const prioKey = isPants ? 'waist' : 'shoulder';
+        const prioLabel = isPants ? 'ウエスト' : '肩幅';
+        const prioVal = current.measurements[prioKey] ?? '-';
+        const prioDiff = typeof prioVal === 'number' && typeof ref.measurements[prioKey] === 'number'
+          ? Number((prioVal - ref.measurements[prioKey]).toFixed(1))
+          : 0;
+
+        document.getElementById('sim-metrics-grid').innerHTML = `
+          <div class="rounded-xl p-3 border ${isJustAfter ? 'bg-emerald-50 border-emerald-200' : 'bg-slate-50 border-slate-200'}">
+            <div class="text-[11px] text-slate-500">お直し後の${isPants ? '股下' : '着丈'}</div>
+            <div class="text-base font-bold text-slate-900 mt-0.5">${afterHemVal} cm</div>
+            <div class="text-[11px] font-semibold mt-0.5 ${isJustAfter ? 'text-emerald-700' : 'text-amber-700'}">
+              基準差 ${afterDiff > 0 ? '+' : ''}${afterDiff}cm ${isJustAfter ? '◎ 神サイズ一致！' : (afterDiff > 0 ? 'もう少し詰め可' : '短くなりすぎ注意')}
+            </div>
+          </div>
+          <div class="rounded-xl p-3 border bg-slate-50 border-slate-200">
+            <div class="text-[11px] text-slate-500">${prioLabel}（基準 ${ref.measurements[prioKey]}cm）</div>
+            <div class="text-base font-bold text-slate-900 mt-0.5">${prioVal} cm</div>
+            <div class="text-[11px] font-semibold mt-0.5 text-slate-600">
+              基準差 ${prioDiff > 0 ? '+' : ''}${prioDiff}cm
+            </div>
+          </div>
+        `;
+      }
+
+      // ---- Rendering: Tab 2 (Wardrobe) ----
+      function renderWardrobe() {
+        document.getElementById('nav-wardrobe-count').textContent = state.garments.length;
+        document.getElementById('kpi-total').textContent = state.garments.length;
+        document.getElementById('kpi-ref').textContent = state.garments.filter(g => g.isRef).length;
+        document.getElementById('kpi-altered').textContent = state.garments.filter(g => g.altered).length;
+        document.getElementById('kpi-declutter').textContent = state.garments.filter(g => g.status === 'declutter').length;
+
+        const q = state.wardrobeSearch.trim().toLowerCase();
+        const filtered = state.garments.filter(g => {
+          if (state.wardrobeCatFilter !== 'all' && g.category !== state.wardrobeCatFilter) return false;
+          if (state.wardrobeStatusFilter === 'ref' && !g.isRef) return false;
+          if (state.wardrobeStatusFilter === 'altered' && !g.altered) return false;
+          if (['active', 'hold', 'declutter'].includes(state.wardrobeStatusFilter) && g.status !== state.wardrobeStatusFilter) return false;
+          if (q && !(g.name.toLowerCase().includes(q) || (g.brand || '').toLowerCase().includes(q) || (g.memo || '').toLowerCase().includes(q))) {
+            return false;
+          }
+          return true;
+        });
+
+        const grid = document.getElementById('wardrobe-grid');
+        if (filtered.length === 0) {
+          grid.innerHTML = `
+            <div class="col-span-full bg-white rounded-2xl border border-dashed border-slate-300 p-10 text-center space-y-2">
+              <div class="text-sm font-bold text-slate-700">該当するアイテムがありません</div>
+              <p class="text-xs text-slate-500">フィルタを変えるか、右上の「服を登録」から追加してください。</p>
+            </div>
+          `;
+          return;
+        }
+
+        const statusBadgeMap = {
+          active: '<span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">一軍</span>',
+          hold: '<span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-50 text-amber-700 border border-amber-200">保留</span>',
+          declutter: '<span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-rose-50 text-rose-700 border border-rose-200">断捨離候補</span>'
+        };
+
+        grid.innerHTML = filtered.map(g => {
+          const fields = getFieldsForCategory(g.category);
+          const catLabel = CATEGORY_META[g.category]?.label || g.category;
+          return `
+            <div class="bg-white rounded-2xl border border-slate-200/80 p-4 card-shadow flex flex-col justify-between gap-3">
+              <div class="space-y-3">
+                <div class="flex items-start gap-3">
+                  <div class="w-16 h-16 rounded-xl bg-slate-50 border border-slate-200/80 flex items-center justify-center overflow-hidden shrink-0">
+                    ${g.photo ? `<img src="${g.photo}" alt="${g.name}" class="w-full h-full object-cover" />` : renderGarmentSVG(g.category, g.color)}
+                  </div>
+                  <div class="min-w-0 flex-1">
+                    <div class="flex items-center gap-1.5 flex-wrap">
+                      <span class="text-[10px] font-medium text-slate-500">${catLabel}</span>
+                      ${statusBadgeMap[g.status] || ''}
+                      ${g.isRef ? '<span class="text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-amber-100 text-amber-800">★基準服</span>' : ''}
+                    </div>
+                    <h3 class="text-sm font-bold text-slate-900 truncate mt-0.5">${g.name}</h3>
+                    <div class="text-xs text-slate-500 truncate">${g.brand || 'ブランド未設定'} / サイズ ${g.sizeTag}</div>
+                  </div>
+                </div>
+
+                ${g.altered ? `
+                  <div class="text-[11px] font-medium text-indigo-800 bg-indigo-50 border border-indigo-200/70 rounded-lg px-2.5 py-1.5 flex items-center gap-1.5">
+                    <span>✂️ ${g.alterNote || `丈詰め -${g.hemCm}cm`}</span>
+                  </div>
+                ` : ''}
+
+                <div class="grid grid-cols-4 gap-1 text-center bg-slate-50 rounded-xl p-2 border border-slate-100">
+                  ${fields.map(f => `
+                    <div>
+                      <div class="text-[10px] text-slate-400">${f.label.slice(0, 3)}</div>
+                      <div class="text-xs font-bold text-slate-800">${g.measurements[f.key] ?? '-'}</div>
+                    </div>
+                  `).join('')}
+                </div>
+
+                ${g.memo ? `<p class="text-xs text-slate-600 line-clamp-2">${g.memo}</p>` : ''}
+              </div>
+
+              <div class="pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
+                <button type="button" data-wear-id="${g.id}" class="px-2.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold transition">
+                  着た！ (${g.wearCount || 0}回)
+                </button>
+                <div class="flex items-center gap-1.5">
+                  <button type="button" data-use-ref="${g.id}" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold text-indigo-700 bg-indigo-50 hover:bg-indigo-100 transition">基準にする</button>
+                  <button type="button" data-edit-id="${g.id}" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:bg-slate-100 transition">編集</button>
+                </div>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      // ---- Rendering: Tab 3 (Declutter & Analytics) ----
+      function renderDeclutter() {
+        const counts = { tshirt: 0, shirt: 0, outer: 0, pants: 0 };
+        state.garments.forEach(g => {
+          if (counts[g.category] !== undefined) counts[g.category]++;
+        });
+
+        const ctx = document.getElementById('category-chart');
+        if (categoryChart) categoryChart.destroy();
+        categoryChart = new Chart(ctx, {
+          type: 'doughnut',
+          data: {
+            labels: ['Tシャツ・カットソー', 'シャツ', 'アウター', 'パンツ'],
+            datasets: [{
+              data: [counts.tshirt, counts.shirt, counts.outer, counts.pants],
+              backgroundColor: ['#0f172a', '#6366f1', '#f59e0b', '#10b981'],
+              borderWidth: 2,
+              borderColor: '#ffffff'
+            }]
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            cutout: '62%',
+            plugins: {
+              legend: {
+                position: 'bottom',
+                labels: { boxWidth: 12, padding: 14, font: { size: 12 } }
+              }
+            }
+          }
+        });
+
+        const candidates = state.garments.filter(g => g.status === 'declutter' || (g.wearCount || 0) <= 2);
+        document.getElementById('declutter-badge-count').textContent = `${candidates.length}着`;
+
+        const listEl = document.getElementById('declutter-list');
+        if (candidates.length === 0) {
+          listEl.innerHTML = `<div class="rounded-xl bg-emerald-50 border border-emerald-200 p-4 text-xs font-medium text-emerald-800">素晴らしい！現在、着用回数の少ない断捨離候補はありません。</div>`;
+          return;
+        }
+
+        listEl.innerHTML = candidates.map(g => `
+          <div class="rounded-xl border border-slate-200 p-3.5 flex flex-wrap items-center justify-between gap-3">
+            <div class="min-w-0">
+              <div class="flex items-center gap-2">
+                <span class="text-sm font-bold text-slate-900">${g.name}</span>
+                <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-rose-50 text-rose-700">着用 ${g.wearCount || 0}回</span>
+              </div>
+              <p class="text-xs text-slate-500 mt-0.5">${g.memo || '着用頻度が低めです。サイズ感や手持ちとの相性を見直してみましょう。'}</p>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <button type="button" data-keep-id="${g.id}" class="px-3 py-1.5 rounded-lg border border-slate-300 text-xs font-semibold text-slate-700 hover:bg-slate-50">残す（一軍へ）</button>
+              <button type="button" data-dispose-id="${g.id}" class="px-3 py-1.5 rounded-lg bg-rose-600 hover:bg-rose-700 text-white text-xs font-semibold">手放す（削除）</button>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      // ---- Modal Helpers ----
+      function renderFormMeasurements(cat, values = {}) {
+        const fields = getFieldsForCategory(cat);
+        document.getElementById('form-measurements-grid').innerHTML = fields.map(f => `
+          <div>
+            <label for="form-m-${f.key}" class="block text-[11px] font-medium text-slate-600 mb-1">${f.label} (cm)</label>
+            <input type="number" step="0.5" id="form-m-${f.key}" value="${values[f.key] ?? ''}" placeholder="例：48.0" class="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-1.5 text-sm focus:outline-none focus:ring-2 focus:ring-slate-900" />
+          </div>
+        `).join('');
+      }
+
+      function openModal(garment = null) {
+        const modal = document.getElementById('garment-modal');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+
+        document.getElementById('modal-title').textContent = garment ? '服の情報を編集' : '新しい服を登録';
+        document.getElementById('form-id').value = garment ? garment.id : '';
+        document.getElementById('form-category').value = garment ? garment.category : 'tshirt';
+        document.getElementById('form-size-tag').value = garment ? garment.sizeTag : 'L';
+        document.getElementById('form-name').value = garment ? garment.name : '';
+        document.getElementById('form-brand').value = garment ? (garment.brand || '') : '';
+        document.getElementById('form-color').value = garment ? (garment.color || '#1e293b') : '#1e293b';
+        document.getElementById('form-altered').checked = garment ? !!garment.altered : false;
+        document.getElementById('form-hem-cm').value = garment ? (garment.hemCm || '') : '';
+        document.getElementById('form-alter-note').value = garment ? (garment.alterNote || '') : '';
+        document.getElementById('form-alter-details').classList.toggle('hidden', !(garment && garment.altered));
+        document.getElementById('form-is-ref').checked = garment ? !!garment.isRef : false;
+        document.getElementById('form-status').value = garment ? (garment.status || 'active') : 'active';
+        document.getElementById('form-memo').value = garment ? (garment.memo || '') : '';
+        document.getElementById('btn-delete-garment').classList.toggle('hidden', !garment);
+
+        state.tempPhotoData = garment ? (garment.photo || '') : '';
+        const preview = document.getElementById('form-photo-preview');
+        preview.innerHTML = state.tempPhotoData
+          ? `<img src="${state.tempPhotoData}" alt="プレビュー" class="w-full h-full object-cover" />`
+          : renderGarmentSVG(garment ? garment.category : 'tshirt', garment ? garment.color : '#1e293b');
+
+        renderFormMeasurements(garment ? garment.category : 'tshirt', garment ? garment.measurements : {});
+      }
+
+      function closeModal() {
+        const modal = document.getElementById('garment-modal');
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+
+      // ---- Tab Switch ----
+      function switchTab(tabName) {
+        state.activeTab = tabName;
+        document.querySelectorAll('[data-tab]').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.tab === tabName);
+        });
+        document.getElementById('view-checker').classList.toggle('hidden', tabName !== 'checker');
+        document.getElementById('view-wardrobe').classList.toggle('hidden', tabName !== 'wardrobe');
+        document.getElementById('view-declutter').classList.toggle('hidden', tabName !== 'declutter');
+
+        if (tabName === 'checker') renderChecker();
+        if (tabName === 'wardrobe') renderWardrobe();
+        if (tabName === 'declutter') renderDeclutter();
+      }
+
+      // ---- Event Wiring ----
+      function bindEvents() {
+        document.querySelectorAll('[data-tab]').forEach(btn => {
+          btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+        });
+
+        document.getElementById('ref-select').addEventListener('change', (e) => {
+          state.selectedRefId = e.target.value;
+          const ref = getSelectedRef();
+          if (ref) {
+            const isPants = CATEGORY_META[ref.category]?.type === 'pants';
+            const pasteArea = document.getElementById('size-table-paste');
+            pasteArea.value = isPants ? SAMPLE_PASTE_PANTS : SAMPLE_PASTE_TOPS;
+            state.productName = isPants ? 'ZOZO ワイドテーパードパンツ（サンプル）' : 'ZOZO ヘビーコットン ボクシーTシャツ';
+            document.getElementById('paste-product-name').value = state.productName;
+            state.candidateSizes = parseSizeTable(pasteArea.value, ref.category);
+            autoPickBestSim();
+          }
+          renderChecker();
+        });
+
+        document.getElementById('toggle-hemming').addEventListener('change', (e) => {
+          state.allowHemming = e.target.checked;
+          saveState();
+          renderChecker();
+        });
+
+        document.getElementById('hemming-max-range').addEventListener('input', (e) => {
+          state.maxHemCm = parseFloat(e.target.value);
+          saveState();
+          renderChecker();
+        });
+
+        document.getElementById('toggle-sleeve-hem').addEventListener('change', (e) => {
+          state.allowSleeveHem = e.target.checked;
+          saveState();
+          renderChecker();
+        });
+
+        document.getElementById('btn-toggle-tolerances').addEventListener('click', () => {
+          document.getElementById('tolerance-panel').classList.toggle('hidden');
+        });
+
+        document.getElementById('tolerance-inputs').addEventListener('input', (e) => {
+          const key = e.target.dataset.tolKey;
+          const bound = e.target.dataset.tolBound;
+          if (!key || !bound) return;
+          const val = parseFloat(e.target.value);
+          if (!isNaN(val)) {
+            state.tolerances[key][bound] = val;
+            saveState();
+            renderEvaluationResults();
+          }
+        });
+
+        document.getElementById('btn-reset-tolerances').addEventListener('click', () => {
+          [...TOPS_FIELDS, ...PANTS_FIELDS].forEach(f => {
+            state.tolerances[f.key] = { min: f.defaultMin, max: f.defaultMax };
+          });
+          saveState();
+          renderChecker();
+          showToast('許容範囲をデフォルトに戻しました');
+        });
+
+        // Input Mode Switch
+        document.getElementById('mode-paste-btn').addEventListener('click', () => {
+          state.inputMode = 'paste';
+          document.getElementById('input-mode-paste').classList.remove('hidden');
+          document.getElementById('input-mode-manual').classList.add('hidden');
+          document.getElementById('mode-paste-btn').className = 'px-2.5 py-1 rounded-md font-medium bg-white text-slate-900 shadow-sm';
+          document.getElementById('mode-manual-btn').className = 'px-2.5 py-1 rounded-md font-medium text-slate-500 hover:text-slate-900';
+        });
+
+        document.getElementById('mode-manual-btn').addEventListener('click', () => {
+          state.inputMode = 'manual';
+          document.getElementById('input-mode-paste').classList.add('hidden');
+          document.getElementById('input-mode-manual').classList.remove('hidden');
+          document.getElementById('mode-manual-btn').className = 'px-2.5 py-1 rounded-md font-medium bg-white text-slate-900 shadow-sm';
+          document.getElementById('mode-paste-btn').className = 'px-2.5 py-1 rounded-md font-medium text-slate-500 hover:text-slate-900';
+        });
+
+        document.getElementById('btn-load-sample-tops').addEventListener('click', () => {
+          const topsRef = state.garments.find(g => CATEGORY_META[g.category]?.type === 'tops');
+          if (topsRef) state.selectedRefId = topsRef.id;
+          document.getElementById('paste-product-name').value = 'ZOZO ヘビーコットン ボクシーTシャツ';
+          document.getElementById('size-table-paste').value = SAMPLE_PASTE_TOPS;
+          runPasteCheck();
+        });
+
+        document.getElementById('btn-load-sample-pants').addEventListener('click', () => {
+          const pantsRef = state.garments.find(g => CATEGORY_META[g.category]?.type === 'pants');
+          if (pantsRef) state.selectedRefId = pantsRef.id;
+          document.getElementById('paste-product-name').value = 'ZOZO ワイドテーパードパンツ';
+          document.getElementById('size-table-paste').value = SAMPLE_PASTE_PANTS;
+          runPasteCheck();
+        });
+
+        document.getElementById('btn-parse-check').addEventListener('click', runPasteCheck);
+
+        document.getElementById('btn-manual-check').addEventListener('click', () => {
+          const ref = getSelectedRef();
+          if (!ref) return;
+          const fields = getFieldsForCategory(ref.category);
+          const measurements = {};
+          fields.forEach(f => {
+            const v = parseFloat(document.getElementById(`manual-field-${f.key}`)?.value);
+            if (!isNaN(v)) measurements[f.key] = v;
+          });
+          state.productName = document.getElementById('manual-product-name').value.trim() || '入力アイテム';
+          const sizeLabel = document.getElementById('manual-size-label').value.trim() || 'L';
+          state.candidateSizes = [{ sizeLabel, measurements }];
+          autoPickBestSim();
+          renderEvaluationResults();
+          showToast(`${sizeLabel}サイズを判定しました`, 'success');
+        });
+
+        // Simulator Controls
+        document.getElementById('sim-size-pills').addEventListener('click', (e) => {
+          const btn = e.target.closest('[data-sim-pill]');
+          if (!btn) return;
+          state.selectedSimIndex = Number(btn.dataset.simPill);
+          syncSimHemToRecommended();
+          renderEvaluationResults();
+        });
+
+        document.getElementById('sim-hem-slider').addEventListener('input', (e) => {
+          state.simHemCm = parseFloat(e.target.value);
+          const ref = getSelectedRef();
+          if (ref) {
+            const evaluated = state.candidateSizes.map(c => evaluateCandidate(c, ref));
+            renderSimulator(ref, evaluated);
+          }
+        });
+
+        document.getElementById('btn-auto-hem').addEventListener('click', () => {
+          const ref = getSelectedRef();
+          const cand = state.candidateSizes[state.selectedSimIndex];
+          if (!ref || !cand) return;
+          const hemKey = CATEGORY_META[ref.category]?.type === 'pants' ? 'inseam' : 'length';
+          const diff = (cand.measurements[hemKey] || 0) - (ref.measurements[hemKey] || 0);
+          state.simHemCm = Math.max(0, Math.min(10, Math.round(diff * 2) / 2));
+          const evaluated = state.candidateSizes.map(c => evaluateCandidate(c, ref));
+          renderSimulator(ref, evaluated);
+        });
+
+        // Result Cards delegation
+        document.getElementById('size-results-list').addEventListener('click', (e) => {
+          const simBtn = e.target.closest('[data-sim-pick]');
+          if (simBtn) {
+            state.selectedSimIndex = Number(simBtn.dataset.simPick);
+            syncSimHemToRecommended();
+            renderEvaluationResults();
+            document.getElementById('hemming-sim-card').scrollIntoView({ behavior: 'smooth', block: 'center' });
+            return;
+          }
+          const saveBtn = e.target.closest('[data-save-cand]');
+          if (saveBtn) {
+            const idx = Number(saveBtn.dataset.saveCand);
+            const cand = state.candidateSizes[idx];
+            const ref = getSelectedRef();
+            if (!cand || !ref) return;
+            const evalRes = evaluateCandidate(cand, ref);
+            const isPants = CATEGORY_META[ref.category]?.type === 'pants';
+            const hemKey = isPants ? 'inseam' : 'length';
+            const savedMeasurements = { ...cand.measurements };
+            if (evalRes.recommendedHemCm > 0 && typeof savedMeasurements[hemKey] === 'number') {
+              savedMeasurements[hemKey] = Number((savedMeasurements[hemKey] - evalRes.recommendedHemCm).toFixed(1));
+            }
+            const newItem = {
+              id: 'g-' + Date.now(),
+              name: state.productName || '保存した候補アイテム',
+              brand: 'ネット検討品',
+              category: ref.category,
+              sizeTag: cand.sizeLabel,
+              color: '#334155',
+              photo: '',
+              isRef: false,
+              altered: evalRes.recommendedHemCm > 0,
+              hemCm: evalRes.recommendedHemCm,
+              alterNote: evalRes.recommendedHemCm > 0 ? `${isPants ? '股下' : '着丈'} -${evalRes.recommendedHemCm}cm 丈詰め予定` : '',
+              status: 'hold',
+              wearCount: 0,
+              lastWorn: '',
+              memo: evalRes.summaryText,
+              measurements: savedMeasurements
+            };
+            state.garments.unshift(newItem);
+            saveState();
+            renderWardrobe();
+            showToast(`「${newItem.name} (${cand.sizeLabel})」をワードローブに保存しました`, 'success');
+          }
+        });
+
+        // Wardrobe filters
+        document.getElementById('wardrobe-cat-filters').addEventListener('click', (e) => {
+          const btn = e.target.closest('.cat-filter-btn');
+          if (!btn) return;
+          state.wardrobeCatFilter = btn.dataset.cat;
+          document.querySelectorAll('.cat-filter-btn').forEach(b => {
+            const active = b.dataset.cat === state.wardrobeCatFilter;
+            b.className = `cat-filter-btn px-3 py-1.5 rounded-lg text-xs transition ${active ? 'font-semibold bg-slate-900 text-white' : 'font-medium bg-slate-100 text-slate-600 hover:bg-slate-200'}`;
+          });
+          renderWardrobe();
+        });
+
+        document.getElementById('wardrobe-status-filter').addEventListener('change', (e) => {
+          state.wardrobeStatusFilter = e.target.value;
+          renderWardrobe();
+        });
+
+        document.getElementById('wardrobe-search').addEventListener('input', (e) => {
+          state.wardrobeSearch = e.target.value;
+          renderWardrobe();
+        });
+
+        // Wardrobe grid actions
+        document.getElementById('wardrobe-grid').addEventListener('click', (e) => {
+          const wearBtn = e.target.closest('[data-wear-id]');
+          if (wearBtn) {
+            const g = state.garments.find(item => item.id === wearBtn.dataset.wearId);
+            if (g) {
+              g.wearCount = (g.wearCount || 0) + 1;
+              g.lastWorn = new Date().toISOString().slice(0, 10);
+              saveState();
+              renderWardrobe();
+              showToast(`「${g.name}」の着用回数を ${g.wearCount}回 に更新しました`, 'success');
+            }
+            return;
+          }
+          const refBtn = e.target.closest('[data-use-ref]');
+          if (refBtn) {
+            const g = state.garments.find(item => item.id === refBtn.dataset.useRef);
+            if (g) {
+              g.isRef = true;
+              state.selectedRefId = g.id;
+              saveState();
+              switchTab('checker');
+              showToast(`「${g.name}」を神サイズ基準服にセットしました`, 'success');
+            }
+            return;
+          }
+          const editBtn = e.target.closest('[data-edit-id]');
+          if (editBtn) {
+            const g = state.garments.find(item => item.id === editBtn.dataset.editId);
+            if (g) openModal(g);
+          }
+        });
+
+        // Declutter actions
+        document.getElementById('declutter-list').addEventListener('click', (e) => {
+          const keepBtn = e.target.closest('[data-keep-id]');
+          if (keepBtn) {
+            const g = state.garments.find(item => item.id === keepBtn.dataset.keepId);
+            if (g) {
+              g.status = 'active';
+              g.wearCount = Math.max(3, g.wearCount || 0);
+              saveState();
+              renderDeclutter();
+              renderWardrobe();
+              showToast(`「${g.name}」を一軍に戻しました`, 'success');
+            }
+            return;
+          }
+          const disposeBtn = e.target.closest('[data-dispose-id]');
+          if (disposeBtn) {
+            const id = disposeBtn.dataset.disposeId;
+            const g = state.garments.find(item => item.id === id);
+            state.garments = state.garments.filter(item => item.id !== id);
+            ensureValidRefSelection();
+            saveState();
+            renderDeclutter();
+            renderWardrobe();
+            showToast(`「${g?.name || 'アイテム'}」を手放し（削除）しました`);
+          }
+        });
+
+        // Modal controls
+        document.getElementById('btn-open-add-modal').addEventListener('click', () => openModal(null));
+        document.getElementById('btn-close-modal').addEventListener('click', closeModal);
+        document.getElementById('btn-cancel-modal').addEventListener('click', closeModal);
+
+        document.getElementById('form-category').addEventListener('change', (e) => {
+          renderFormMeasurements(e.target.value, {});
+          if (!state.tempPhotoData) {
+            document.getElementById('form-photo-preview').innerHTML = renderGarmentSVG(e.target.value, document.getElementById('form-color').value);
+          }
+        });
+
+        document.getElementById('form-color').addEventListener('input', (e) => {
+          if (!state.tempPhotoData) {
+            document.getElementById('form-photo-preview').innerHTML = renderGarmentSVG(document.getElementById('form-category').value, e.target.value);
+          }
+        });
+
+        document.getElementById('form-altered').addEventListener('change', (e) => {
+          document.getElementById('form-alter-details').classList.toggle('hidden', !e.target.checked);
+        });
+
+        document.getElementById('form-photo-input').addEventListener('change', (e) => {
+          const file = e.target.files?.[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = () => {
+            state.tempPhotoData = String(reader.result || '');
+            document.getElementById('form-photo-preview').innerHTML = `<img src="${state.tempPhotoData}" alt="プレビュー" class="w-full h-full object-cover" />`;
+          };
+          reader.readAsDataURL(file);
+        });
+
+        document.getElementById('garment-form').addEventListener('submit', (e) => {
+          e.preventDefault();
+          const id = document.getElementById('form-id').value;
+          const category = document.getElementById('form-category').value;
+          const fields = getFieldsForCategory(category);
+          const measurements = {};
+          fields.forEach(f => {
+            const v = parseFloat(document.getElementById(`form-m-${f.key}`)?.value);
+            if (!isNaN(v)) measurements[f.key] = v;
+          });
+
+          const existing = id ? state.garments.find(g => g.id === id) : null;
+          const payload = {
+            id: id || ('g-' + Date.now()),
+            name: document.getElementById('form-name').value.trim(),
+            brand: document.getElementById('form-brand').value.trim(),
+            category,
+            sizeTag: document.getElementById('form-size-tag').value.trim(),
+            color: document.getElementById('form-color').value,
+            photo: state.tempPhotoData,
+            isRef: document.getElementById('form-is-ref').checked,
+            altered: document.getElementById('form-altered').checked,
+            hemCm: parseFloat(document.getElementById('form-hem-cm').value) || 0,
+            alterNote: document.getElementById('form-alter-note').value.trim(),
+            status: document.getElementById('form-status').value,
+            wearCount: existing ? (existing.wearCount || 0) : 0,
+            lastWorn: existing ? (existing.lastWorn || '') : '',
+            memo: document.getElementById('form-memo').value.trim(),
+            measurements
+          };
+
+          if (existing) {
+            const idx = state.garments.findIndex(g => g.id === id);
+            state.garments[idx] = payload;
+            showToast(`「${payload.name}」を更新しました`, 'success');
+          } else {
+            state.garments.unshift(payload);
+            if (payload.isRef) state.selectedRefId = payload.id;
+            showToast(`「${payload.name}」を登録しました`, 'success');
+          }
+
+          ensureValidRefSelection();
+          saveState();
+          closeModal();
+          renderChecker();
+          renderWardrobe();
+          if (state.activeTab === 'declutter') renderDeclutter();
+        });
+
+        document.getElementById('btn-delete-garment').addEventListener('click', () => {
+          const id = document.getElementById('form-id').value;
+          if (!id) return;
+          state.garments = state.garments.filter(g => g.id !== id);
+          ensureValidRefSelection();
+          saveState();
+          closeModal();
+          renderChecker();
+          renderWardrobe();
+          showToast('アイテムを削除しました');
+        });
+
+        // Export / Import JSON
+        document.getElementById('btn-export-json').addEventListener('click', () => {
+          const dataStr = JSON.stringify({ garments: state.garments, tolerances: state.tolerances }, null, 2);
+          const blob = new Blob([dataStr], { type: 'application/json' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = `myfit_closet_${new Date().toISOString().slice(0, 10)}.json`;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          URL.revokeObjectURL(url);
+          showToast('JSONファイルを書き出しました', 'success');
+        });
+
+        document.getElementById('input-import-json').addEventListener('change', (e) => {
+          const file = e.target.files?.[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = () => {
+            try {
+              const parsed = JSON.parse(String(reader.result || '{}'));
+              if (Array.isArray(parsed.garments)) {
+                state.garments = parsed.garments;
+                if (parsed.tolerances) state.tolerances = { ...state.tolerances, ...parsed.tolerances };
+                ensureValidRefSelection();
+                saveState();
+                renderChecker();
+                renderWardrobe();
+                renderDeclutter();
+                showToast('データを読み込みました', 'success');
+              } else {
+                showToast('形式が正しくありません', 'warn');
+              }
+            } catch (err) {
+              showToast('JSONの読み込みに失敗しました', 'warn');
+            }
+          };
+          reader.readAsText(file);
+        });
+      }
+
+      function runPasteCheck() {
+        const ref = getSelectedRef();
+        if (!ref) return;
+        const text = document.getElementById('size-table-paste').value;
+        state.productName = document.getElementById('paste-product-name').value.trim() || 'ネット商品';
+        const parsed = parseSizeTable(text, ref.category);
+        if (parsed.length === 0) {
+          showToast('サイズ表を読み取れませんでした。1行目に「肩幅・身幅・着丈」などの見出しがあるか確認してください。', 'warn');
+          return;
+        }
+        state.candidateSizes = parsed;
+        autoPickBestSim();
+        renderChecker();
+        showToast(`${parsed.length}サイズを自動判定しました`, 'success');
+      }
+
+      function autoPickBestSim() {
+        const ref = getSelectedRef();
+        if (!ref || state.candidateSizes.length === 0) return;
+        const evaluated = state.candidateSizes.map(c => evaluateCandidate(c, ref));
+        let bestIdx = 0;
+        let bestScore = -1;
+        evaluated.forEach((e, i) => {
+          if (e.score > bestScore) {
+            bestScore = e.score;
+            bestIdx = i;
+          }
+        });
+        state.selectedSimIndex = bestIdx;
+        syncSimHemToRecommended();
+      }
+
+      function syncSimHemToRecommended() {
+        const ref = getSelectedRef();
+        const cand = state.candidateSizes[state.selectedSimIndex];
+        if (!ref || !cand) {
+          state.simHemCm = 0;
+          return;
+        }
+        const evalRes = evaluateCandidate(cand, ref);
+        state.simHemCm = evalRes.recommendedHemCm > 0 ? evalRes.recommendedHemCm : 0;
+      }
+
+      // ---- Init ----
+      window.addEventListener('DOMContentLoaded', () => {
+        loadState();
+        bindEvents();
+        document.getElementById('size-table-paste').value = SAMPLE_PASTE_TOPS;
+        const ref = getSelectedRef();
+        if (ref) {
+          state.candidateSizes = parseSizeTable(SAMPLE_PASTE_TOPS, ref.category);
+          autoPickBestSim();
+        }
+        renderChecker();
+        renderWardrobe();
+        if (window.lucide) window.lucide.createIcons();
+      });
+    })();
+  </script>
+</body>
+</html>
